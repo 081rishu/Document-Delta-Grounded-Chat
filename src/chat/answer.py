@@ -108,9 +108,23 @@ class GroundedChat:
 
     def ask(self, question: str) -> Answer:
         with self.tracer.span("chat.ask", question=question) as span:
-            passages = self.index.search(
-                question, self.config.retrieval_top_k, self.config.retrieval_min_score
-            )
+            # Retrieval gets its own span rather than being folded into the answer. The
+            # brief asks a trace to span ingest -> delta -> retrieve -> LLM -> answer, and
+            # separating it is what makes a bad answer diagnosable: it distinguishes
+            # "retrieval found the wrong passages" from "retrieval was fine and the model
+            # misread them", which are different bugs with different fixes.
+            with self.tracer.span("chat.retrieve", question=question) as retrieval_span:
+                passages = self.index.search(
+                    question, self.config.retrieval_top_k, self.config.retrieval_min_score
+                )
+                retrieval_span.set(
+                    retrieved=len(passages),
+                    sources=sorted({p.source for p in passages}),
+                    top_k=self.config.retrieval_top_k,
+                    min_score=self.config.retrieval_min_score,
+                    citations_available=[p.citation for p in passages],
+                )
+
             span.set(retrieved=len(passages), sources=sorted({p.source for p in passages}))
 
             if not passages:
