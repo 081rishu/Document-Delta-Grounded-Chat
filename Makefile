@@ -4,7 +4,7 @@ BIN := $(VENV)/bin
 
 .DEFAULT_GOAL := help
 
-.PHONY: help install samples run run-all chat eval test lint clean
+.PHONY: help install samples run run-all chat eval metrics test lint clean
 
 help:
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) \
@@ -42,3 +42,6 @@ chat: ## Ask a question about a sample pair (make chat PAIR=export-gas-pid Q="wh
 
 eval: ## Score the system against ground truth and print a scorecard
 	$(BIN)/python eval/run_eval.py
+
+metrics: ## Aggregate latency, cost and failures across all traced requests
+	$(BIN)/python tools/metrics.py
