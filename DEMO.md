@@ -218,7 +218,39 @@ That output is real. It is what prompted the guard.
 
 ---
 
-## 5. Reproducing without an API key
+## 5. Aggregate metrics
+
+```
+$ make metrics
+
+Time by stage  (summed across all requests)
+  llm.call                   47     1068.6s     22735ms  25.9% ########
+  ocr.region                 64     1015.9s     15873ms  24.6% #######
+  ocr.enrich                110     1004.6s      9133ms  24.3% #######
+  ingest.parse              113      348.5s      3084ms   8.4% ###
+  align                      76      144.8s      1906ms   3.5% #
+  understand                 84        8.5s       101ms   0.2% #
+  delta                      71        0.4s         6ms   0.0% #
+
+Model usage
+  model calls            110
+  tokens                 1,719,781
+  total cost             $0.2161
+  free from cache        133 of 160 requests (83%)
+
+Failures  (1 of 160)
+  PIDNotFound              1
+    runs/2adc0b88bf084f15.jsonl  PIDNotFound: could not resolve PID 'THIS-PID-DOES-NOT-EXIST'
+```
+
+**The delta engine is 0.01% of runtime.** Essentially all cost and latency is OCR — which is
+the whole argument for content-addressing it and committing the cache. The failure row is a
+real traced failure, deliberately provoked: a bad PID leaves a typed error on both the span and
+the trace, and names the PIDs that would have worked.
+
+---
+
+## 6. Reproducing without an API key
 
 `.artifacts/ocr` and `.artifacts/llm` (730 KB, committed) hold every model response keyed by
 input hash. A reviewer with no `OPENAI_API_KEY` gets byte-identical numbers — which matters

@@ -21,12 +21,44 @@ make samples                 # build the labelled sample set (offline, determini
 make run PAIR=export-gas-pid # → out/<pair>/delta.md + delta.json + runs/<trace>.jsonl
 make chat PAIR=export-gas-pid Q="did any line sizes change?"
 make eval                    # scorecard, and a diff against the previous run
+make metrics                 # latency, cost and failures across all traced requests
 make test                    # 153 tests, offline
 make lint
 ```
 
 `make run` with no `PAIR` uses `export-gas-pid`. `make run-all` does every pair.
 `make help` lists targets.
+
+### Entry points
+
+There is no `main.py` or server, and that is deliberate: §03D leaves the chat interface open
+("CLI, API, or minimal web UI — your call") and lists a served UI under *bonus*. A CLI runs
+with no port, no process to keep alive, and no setup beyond `make install`.
+
+| Command | Script | Does |
+|---|---|---|
+| `make run` | `tools/run_delta.py` | ingest → delta → report |
+| `make chat` | `tools/chat.py` | ingest → delta → report → **chat** |
+| `make eval` | `eval/run_eval.py` | all of the above + scorecard |
+| `make metrics` | `tools/metrics.py` | aggregate traces |
+| `make samples` | `tools/make_samples.py` | rebuild the labelled sample set |
+
+All four are thin wrappers — ~70–90 lines each — over one class,
+[`Pipeline`](src/pipeline.py), which is the programmatic entry point:
+
+```python
+from pipeline import Pipeline
+
+pipeline = Pipeline()
+run  = pipeline.run("EXP-PID-26-RA", "EXP-PID-26-RB")   # delta + report
+chat = pipeline.chat(run)                               # grounded over that delta
+print(chat.ask("did any line sizes change?").text)
+```
+
+Everything is assembled in one place so the CLI, the chat session and the eval harness cannot
+drift into different configurations — a scorecard measuring a differently-wired pipeline than
+`make run` uses would be measuring nothing. Adding an HTTP layer would be a wrapper over the
+same three calls.
 
 ### API key
 
@@ -203,7 +235,28 @@ Two details that matter more than the format:
   total honest.
 
 Structured JSON logs carry the trace id. Failures are recorded on the span and re-raised, never
-swallowed.
+swallowed — a failed request leaves a typed error on both the span and the trace:
+
+```
+span   ingest.resolve   status=error  error=PIDNotFound
+trace  failing_request  status=error  error=PIDNotFound
+```
+
+### Cost and latency budget
+
+`make metrics` aggregates every traced request from `runs/index.jsonl` — the same records the
+traces write, so the summary cannot drift from what it summarises. Across 160 requests:
+
+| | |
+|---|---|
+| Where the time goes | **75% OCR + model calls**, 16% parsing, 3.5% alignment, **0.2% understanding, 0.01% delta** |
+| Total spend | **$0.22** for the whole sample set, all runs |
+| Median billed request | $0.0014 · most expensive $0.063 (a 12-tile scanned page) |
+| Served free from cache | **83% of requests** |
+
+The shape of that table is the argument for the caching design. The delta engine — the part
+that does the actual work — is 0.01% of runtime; essentially all cost and latency is OCR, which
+is why it is content-addressed and why the cache is committed.
 
 ---
 
@@ -271,6 +324,15 @@ reasoned. With a larger labelled set I would fit them.
 
 **Registration is near-identity on this data** — 0px native, 3×2px scanned. The code exists for
 the case the brief describes but our samples do not contain: a genuine photograph of a printout.
+
+**Document-level facts are not retrievable.** Chat indexes page regions and delta entries, but
+facts that live in `Delta.metadata` — sheet counts, source formats, and whether sheets were
+*reordered* — are in neither. So `make eval` question `qa_011`, "were the sheets reordered
+between revisions?", is graded **incorrect**: the system detects the reordering, the delta
+report prints it, and chat still cannot reach it. The fix is small — index a summary passage
+carrying those facts — and it is not done. Left as a documented failure rather than a rushed
+change against the deadline, and it is the clearest single improvement available to the chat
+layer.
 
 ---
 
