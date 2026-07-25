@@ -1,0 +1,493 @@
+{
+  "counts": {
+    "added": 2,
+    "modified": 5,
+    "moved": 2,
+    "removed": 3
+  },
+  "entries": [
+    {
+      "after": "2\"-DO-56-9002-AC21-00",
+      "bbox_a": [
+        0.8719395302004618,
+        0.7327677892109561,
+        0.9199097807121117,
+        0.7396237334842637
+      ],
+      "bbox_b": [
+        0.8719395302004618,
+        0.7309509422320368,
+        0.9253770138014273,
+        0.7403710154626262
+      ],
+      "before": "3\"-DO-56-9002-AC21-00",
+      "change_type": "modified",
+      "confidence": 0.9738,
+      "description": "text changed from '3\"-DO-56-9002-AC21-00' to '2\"-DO-56-9002-AC21-00'",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "margin": 0.1603,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.7703,
+        "structural": null,
+        "text": 0.9524,
+        "total": 0.9477,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_e2bf0b8ec74e",
+      "materiality": null,
+      "object_id_a": "obj_0d661091bfc8",
+      "object_id_b": "obj_aa7272e9903b",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "1/2\"-DC-57-9005-FC11S-00",
+      "bbox_a": [
+        0.8716372754972187,
+        0.6723402299677108,
+        0.9249538162193011,
+        0.6791961742410184
+      ],
+      "bbox_b": [
+        0.8716372754972187,
+        0.6705233829887915,
+        0.9318070751994123,
+        0.6799434562193809
+      ],
+      "before": "3/4\"-DC-57-9005-FC11S-00",
+      "change_type": "modified",
+      "confidence": 0.961,
+      "description": "text changed from '3/4\"-DC-57-9005-FC11S-00' to '1/2\"-DC-57-9005-FC11S-00'",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "margin": 0.3115,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.7601,
+        "structural": null,
+        "text": 0.9167,
+        "total": 0.9219,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_397584f43318",
+      "materiality": null,
+      "object_id_a": "obj_9fe75f8e0a5d",
+      "object_id_b": "obj_e7136a972a5e",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "6\"-PV-26-9021-FC11S-38",
+      "bbox_a": [
+        0.7608060412402917,
+        0.22996493812977842,
+        0.8094837050994438,
+        0.2368209005251633
+      ],
+      "bbox_b": [
+        0.7608060412402917,
+        0.22814812739501372,
+        0.8164007665728642,
+        0.2375682187476804
+      ],
+      "before": "4\"-PV-26-9021-FC11S-38",
+      "change_type": "modified",
+      "confidence": 0.9593,
+      "description": "text changed from '4\"-PV-26-9021-FC11S-38' to '6\"-PV-26-9021-FC11S-38'",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "margin": 0.1393,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.7553,
+        "structural": null,
+        "text": 0.9545,
+        "total": 0.9443,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_c77a3c4468d5",
+      "materiality": null,
+      "object_id_a": "obj_72a9b59bc91d",
+      "object_id_b": "obj_9ca86c34286a",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "63-900002-003",
+      "bbox_a": [
+        0.027204028304938406,
+        0.4349055709295205,
+        0.057201817894462374,
+        0.4417615152028281
+      ],
+      "bbox_b": [
+        0.027204028304938406,
+        0.4330887239506013,
+        0.06007606256518616,
+        0.44250883342534514
+      ],
+      "before": "63-900002-002",
+      "change_type": "modified",
+      "confidence": 0.9371,
+      "description": "text changed from '63-900002-002' to '63-900002-003'",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "margin": 0.1288,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.7864,
+        "structural": null,
+        "text": 0.9231,
+        "total": 0.9343,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_412e2148484b",
+      "materiality": null,
+      "object_id_a": "obj_8ea19635da39",
+      "object_id_b": "obj_a85fa6a2f9f6",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "43-900001-002",
+      "bbox_a": [
+        0.9427707521581129,
+        0.06108131771132952,
+        0.9727684808918451,
+        0.06793728010671439
+      ],
+      "bbox_b": [
+        0.9427707521581129,
+        0.0592645024460455,
+        0.9756425141687658,
+        0.06868459379871214
+      ],
+      "before": "43-900001-001",
+      "change_type": "modified",
+      "confidence": 0.9257,
+      "description": "text changed from '43-900001-001' to '43-900001-002'",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "margin": 0.1219,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.7864,
+        "structural": null,
+        "text": 0.9231,
+        "total": 0.9343,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_7e8d5bab0f1b",
+      "materiality": null,
+      "object_id_a": "obj_d16a7a5cc722",
+      "object_id_b": "obj_6dfaeb7d8bce",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.07415617102839984,
+        0.6372808968369581,
+        0.12283416158706575,
+        0.6441368411102657
+      ],
+      "bbox_b": null,
+      "before": "3\"-WC-40-9000-AC21-00",
+      "change_type": "removed",
+      "confidence": 0.9,
+      "description": "text '3\"-WC-40-9000-AC21-00' removed",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "match_threshold": 0.55,
+        "near_miss_score": 0.7436
+      },
+      "granularity": "object",
+      "id": "dlt_45dcd3388f84",
+      "materiality": null,
+      "object_id_a": "obj_055b46e6c0a5",
+      "object_id_b": null,
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.3302770657863665,
+        0.33443046805411225,
+        0.3346780797796626,
+        0.34128641232741985
+      ],
+      "bbox_b": null,
+      "before": "4\"",
+      "change_type": "removed",
+      "confidence": 0.9,
+      "description": "dimension '4\"' removed",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "match_threshold": 0.55,
+        "near_miss_score": 0.5601
+      },
+      "granularity": "object",
+      "id": "dlt_4a80d1317925",
+      "materiality": null,
+      "object_id_a": "obj_d47a6a796b7a",
+      "object_id_b": null,
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": null,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.9427707521581129,
+        0.7369007826417755,
+        0.9727684808918451,
+        0.7437567269150831
+      ],
+      "bbox_b": null,
+      "before": "56-900001-006",
+      "change_type": "removed",
+      "confidence": 0.9,
+      "description": "text '56-900001-006' removed",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "match_threshold": 0.55,
+        "near_miss_score": 0.8174
+      },
+      "granularity": "object",
+      "id": "dlt_c916cbaf5ece",
+      "materiality": null,
+      "object_id_a": "obj_ef20f2847841",
+      "object_id_b": null,
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "SEE DWG 45",
+      "bbox_a": null,
+      "bbox_b": [
+        0.8704522402720928,
+        0.3289894955741538,
+        0.900081810682987,
+        0.3384096050488977
+      ],
+      "before": null,
+      "change_type": "added",
+      "confidence": 0.6946,
+      "description": "text 'SEE DWG 45' added",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "match_threshold": 0.55,
+        "near_miss_score": 0.2584
+      },
+      "granularity": "object",
+      "id": "dlt_16750f61d9e9",
+      "materiality": null,
+      "object_id_a": null,
+      "object_id_b": "obj_3847a3285815",
+      "object_type": "text",
+      "page_a": null,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "27-PY-0001BB",
+      "bbox_a": [
+        0.1559697686875197,
+        0.05951361305073718,
+        0.18382038978044973,
+        0.06636957544612206
+      ],
+      "bbox_b": [
+        0.1138890904603537,
+        0.09558331994715892,
+        0.1462182237959829,
+        0.10500341129982556
+      ],
+      "before": "27-PY-0001BB",
+      "change_type": "moved",
+      "confidence": 0.6703,
+      "description": "tagged item '27-PY-0001BB' moved 5.5% of the sheet",
+      "evidence": {
+        "displacement": 0.0546,
+        "extraction_confidence": 1.0,
+        "margin": 0.0025,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.1342,
+        "structural": null,
+        "text": 1.0,
+        "total": 0.7773,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_18c0eafc220b",
+      "materiality": null,
+      "object_id_a": "obj_afa91cc207cc",
+      "object_id_b": "obj_5adf53a17142",
+      "object_type": "symbol",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "3\"",
+      "bbox_a": [
+        0.4574307202291929,
+        0.3330053478974911,
+        0.4618317598459803,
+        0.3398612921707987
+      ],
+      "bbox_b": [
+        0.4008931785346479,
+        0.3822807257645487,
+        0.40530874667099603,
+        0.3917008352392926
+      ],
+      "before": "3\"",
+      "change_type": "moved",
+      "confidence": 0.6665,
+      "description": "dimension '3\"' moved 7.6% of the sheet",
+      "evidence": {
+        "displacement": 0.0758,
+        "extraction_confidence": 1.0,
+        "margin": 0.0037,
+        "registration": {
+          "confidence": 1.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "reason": "phase correlation"
+        },
+        "spatial": 0.0878,
+        "structural": null,
+        "text": 1.0,
+        "total": 0.7626,
+        "type": 1.0
+      },
+      "granularity": "object",
+      "id": "dlt_428a37748070",
+      "materiality": null,
+      "object_id_a": "obj_e357754fc36d",
+      "object_id_b": "obj_597490508187",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    },
+    {
+      "after": "HOLD 38",
+      "bbox_a": null,
+      "bbox_b": [
+        0.3242673321394836,
+        0.7133204806728771,
+        0.34446943076491654,
+        0.7227405539034665
+      ],
+      "before": null,
+      "change_type": "added",
+      "confidence": 0.5967,
+      "description": "text 'HOLD 38' added",
+      "evidence": {
+        "extraction_confidence": 1.0,
+        "match_threshold": 0.55,
+        "near_miss_score": 0.3413
+      },
+      "granularity": "object",
+      "id": "dlt_4f22fb026dcc",
+      "materiality": null,
+      "object_id_a": null,
+      "object_id_b": "obj_c91a33a5f0d9",
+      "object_type": "text",
+      "page_a": null,
+      "page_b": 0,
+      "rationale": null,
+      "region": "drawing_area"
+    }
+  ],
+  "metadata": {
+    "alignment": {
+      "objects_matched": 708,
+      "objects_only_in_a": 3,
+      "objects_only_in_b": 2,
+      "pages_matched": 1,
+      "pages_only_in_a": 0,
+      "pages_only_in_b": 0,
+      "sheet_reordering": false
+    },
+    "narrated": false,
+    "objects_a": 711,
+    "objects_b": 710,
+    "pages_a": 1,
+    "pages_b": 1,
+    "source_format_a": "native_pdf",
+    "source_format_b": "native_pdf",
+    "thresholds": {
+      "match": 0.55,
+      "move": 0.02,
+      "noise_floor": 0.95
+    }
+  },
+  "pid_a": "EXP-PID-26-RA",
+  "pid_b": "EXP-PID-26-RB",
+  "revision_a": "A",
+  "revision_b": "B",
+  "total": 12
+}

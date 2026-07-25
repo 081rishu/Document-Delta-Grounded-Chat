@@ -1,0 +1,376 @@
+{
+  "changes": [
+    {
+      "after": "43-900001-002",
+      "bbox_a": [
+        0.9427707521581129,
+        0.06108131771132952,
+        0.9727684808918451,
+        0.06793728010671439
+      ],
+      "bbox_b": [
+        0.9427707521581129,
+        0.06108131827764443,
+        0.9756427805185157,
+        0.06793728010671439
+      ],
+      "before": "43-900001-001",
+      "change_type": "modified",
+      "description": "document reference updated from 43-900001-001 to 43-900001-002",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_c4106fc1bc57",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "6\"-PV-26-9021-FC11S-38",
+      "bbox_a": [
+        0.7608060412402917,
+        0.22996493812977842,
+        0.8094837050994438,
+        0.2368209005251633
+      ],
+      "bbox_b": [
+        0.7608060412402917,
+        0.22996493869609336,
+        0.8164005806560093,
+        0.2368209005251633
+      ],
+      "before": "4\"-PV-26-9021-FC11S-38",
+      "change_type": "modified",
+      "description": "line number revised from 4\"-PV-26-9021-FC11S-38 to 6\"-PV-26-9021-FC11S-38",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_99ec14928071",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "63-900002-003",
+      "bbox_a": [
+        0.027204028304938406,
+        0.4349055709295205,
+        0.057201817894462374,
+        0.4417615152028281
+      ],
+      "bbox_b": [
+        0.027204028304938406,
+        0.43490555337375814,
+        0.060076056665341236,
+        0.4417615152028281
+      ],
+      "before": "63-900002-002",
+      "change_type": "modified",
+      "description": "document reference updated from 63-900002-002 to 63-900002-003",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_fbd4f6097d81",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "2\"-DO-56-9002-AC21-00",
+      "bbox_a": [
+        0.8719395302004618,
+        0.7327677892109561,
+        0.9199097807121117,
+        0.7396237334842637
+      ],
+      "bbox_b": [
+        0.8719395302004618,
+        0.7327677716551937,
+        0.9253771760003568,
+        0.7396237334842637
+      ],
+      "before": "3\"-DO-56-9002-AC21-00",
+      "change_type": "modified",
+      "description": "line number revised from 3\"-DO-56-9002-AC21-00 to 2\"-DO-56-9002-AC21-00",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_e39559373ba4",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "1/2\"-DC-57-9005-FC11S-00",
+      "bbox_a": [
+        0.8716372754972187,
+        0.6723402299677108,
+        0.9249538162193011,
+        0.6791961742410184
+      ],
+      "bbox_b": [
+        0.8716372754972187,
+        0.6723402124119484,
+        0.9318073376509247,
+        0.6791961742410184
+      ],
+      "before": "3/4\"-DC-57-9005-FC11S-00",
+      "change_type": "modified",
+      "description": "line number revised from 3/4\"-DC-57-9005-FC11S-00 to 1/2\"-DC-57-9005-FC11S-00",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_ad360c2d96c0",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.3302770657863665,
+        0.33443046805411225,
+        0.3346780797796626,
+        0.34128641232741985
+      ],
+      "bbox_b": null,
+      "before": "4\"",
+      "change_type": "removed",
+      "description": "pipe_size '4\"' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_e687302eda9e",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.07415617102839984,
+        0.6372808968369581,
+        0.12283416158706575,
+        0.6441368411102657
+      ],
+      "bbox_b": null,
+      "before": "3\"-WC-40-9000-AC21-00",
+      "change_type": "removed",
+      "description": "line_number '3\"-WC-40-9000-AC21-00' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_80e611464d02",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.9427707521581129,
+        0.7369007826417755,
+        0.9727684808918451,
+        0.7437567269150831
+      ],
+      "bbox_b": null,
+      "before": "56-900001-006",
+      "change_type": "removed",
+      "description": "doc_ref '56-900001-006' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_a0018db1994e",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": "3\"",
+      "bbox_a": [
+        0.4574307202291929,
+        0.3330053478974911,
+        0.4618317598459803,
+        0.3398612921707987
+      ],
+      "bbox_b": [
+        0.4008931817234776,
+        0.38409756804772754,
+        0.4053087549372171,
+        0.3909535298767975
+      ],
+      "before": "3\"",
+      "change_type": "moved",
+      "description": "pipe_size '3\"' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_43b80378c375",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "27-PY-0001BB",
+      "bbox_a": [
+        0.1559697686875197,
+        0.05951361305073718,
+        0.18382038978044973,
+        0.06636957544612206
+      ],
+      "bbox_b": [
+        0.11388909163131447,
+        0.09740016416617091,
+        0.14621826142054595,
+        0.10425612599524087
+      ],
+      "before": "27-PY-0001BB",
+      "change_type": "moved",
+      "description": "instrument_tag '27-PY-0001BB' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_c5f96695a030",
+      "object_type": "symbol",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "HOLD 38",
+      "bbox_a": null,
+      "bbox_b": [
+        0.324267337115298,
+        0.7151373168892036,
+        0.3444694330663519,
+        0.7219932787182735
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'HOLD 38' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_98526506fa02",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 0
+    },
+    {
+      "after": "SEE DWG 45",
+      "bbox_a": null,
+      "bbox_b": [
+        0.8704522434908222,
+        0.330806340406451,
+        0.90008166109306,
+        0.33766230223552096
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'SEE DWG 45' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_28fb2f5f998c",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 0
+    }
+  ],
+  "counts": {
+    "added": 2,
+    "modified": 5,
+    "moved": 2,
+    "removed": 3
+  },
+  "pair_id": "export-gas-pid",
+  "pid_a": "EXP-PID-26-RA",
+  "pid_b": "EXP-PID-26-RB",
+  "provenance": {
+    "base_document": "Export Gas Compressor-P&ID.pdf",
+    "caveat": "These are plausible synthetic revisions, not observed revision history.",
+    "known_artifact": "Replacement text renders in Helvetica rather than the document's original typeface. Font is not used as a matching signal anywhere in the pipeline, so this cannot leak the answer to the delta engine.",
+    "method": "Revision B generated by scripted edits applied with PyMuPDF redaction. Ground truth is recorded from the operations actually applied, so it is exact rather than hand-labelled.",
+    "recipe": {
+      "add": 2,
+      "delete": 3,
+      "modify": 5,
+      "move": 2,
+      "rerender_probes": 3
+    },
+    "revision_a_stats": {
+      "characters": 8531,
+      "page_size_pt": [
+        1191,
+        842
+      ],
+      "pages": 1,
+      "vector_paths": 4595
+    },
+    "seed": 20260725,
+    "source": "Supplied with the assignment brief by email, 24 July 2026. Revision A is the file as received, unmodified.",
+    "title": "Export Gas Compressor P&ID"
+  },
+  "source_format": "native_pdf",
+  "unchanged_probes": [
+    {
+      "after": "2\"-WC-40-9034-AC21-00",
+      "bbox_a": [
+        0.07405541305477933,
+        0.4910575884821296,
+        0.12273339720757241,
+        0.4979135327554372
+      ],
+      "bbox_b": [
+        0.07405541305477933,
+        0.49105757092636726,
+        0.12829765293218945,
+        0.4979135327554372
+      ],
+      "before": "2\"-WC-40-9034-AC21-00",
+      "change_type": "unchanged",
+      "description": "'2\"-WC-40-9034-AC21-00' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_dd3fdf330e6b",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "2\"-VA-26-9110-AS20S-00",
+      "bbox_a": [
+        0.4356675103969878,
+        0.2596086696887526,
+        0.48486866218317065,
+        0.26646463208413745
+      ],
+      "bbox_b": [
+        0.4356675103969878,
+        0.2596086702550675,
+        0.4912668967023263,
+        0.26646463208413745
+      ],
+      "before": "2\"-VA-26-9110-AS20S-00",
+      "change_type": "unchanged",
+      "description": "'2\"-VA-26-9110-AS20S-00' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_1c4ef6e0b3af",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "4\"-PV-26-9020-FC11S-38",
+      "bbox_a": [
+        0.7604029837223184,
+        0.24236399091054595,
+        0.809080698828453,
+        0.24921995330593083
+      ],
+      "bbox_b": [
+        0.7604029837223184,
+        0.24236399147686086,
+        0.8159975231380359,
+        0.24921995330593083
+      ],
+      "before": "4\"-PV-26-9020-FC11S-38",
+      "change_type": "unchanged",
+      "description": "'4\"-PV-26-9020-FC11S-38' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_c021218da0ae",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    }
+  ]
+}

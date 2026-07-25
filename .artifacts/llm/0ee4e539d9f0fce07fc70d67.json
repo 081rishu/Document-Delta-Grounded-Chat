@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 14390,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-mini-2024-07-18",
+  "output_tokens": 48,
+  "text": "{\"lines\":[{\"text\":\"0.75 M\",\"bbox\":[0,200,100,250],\"confidence\":1.0},{\"text\":\"S\",\"bbox\":[450,200,470,250],\"confidence\":1.0}]}"
+}

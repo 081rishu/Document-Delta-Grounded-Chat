@@ -1,0 +1,400 @@
+{
+  "changes": [
+    {
+      "after": "8",
+      "bbox_a": [
+        0.869999605066636,
+        0.6835406524966462,
+        0.8791279512293199,
+        0.6974666865185054
+      ],
+      "bbox_b": [
+        0.869999605066636,
+        0.6835406380470352,
+        0.8800198064283973,
+        0.6974666865185054
+      ],
+      "before": "7",
+      "change_type": "modified",
+      "description": "quantity changed from 7 to 8",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_135e39188fce",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "1.5",
+      "bbox_a": [
+        0.23313714320363563,
+        0.6835406524966462,
+        0.2559860329222835,
+        0.6974666865185054
+      ],
+      "bbox_b": [
+        0.23313714320363563,
+        0.6835406380470352,
+        0.2581876466080387,
+        0.6974666865185054
+      ],
+      "before": "1.4",
+      "change_type": "modified",
+      "description": "setpoint retuned from 1.4 to 1.5",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_bce9ec28d580",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "217",
+      "bbox_a": [
+        0.8153016333486519,
+        0.07012879728066801,
+        0.839732350866779,
+        0.08148144230698094
+      ],
+      "bbox_b": [
+        0.8208967889448188,
+        0.02606464085261471,
+        0.8454024720866592,
+        0.037417284674793404
+      ],
+      "before": "217",
+      "change_type": "moved",
+      "description": "quantity '217' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_25e52503313a",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "2.79",
+      "bbox_a": [
+        0.23313714320363563,
+        0.3696014327232284,
+        0.26520468518624896,
+        0.3835275052773832
+      ],
+      "bbox_b": [
+        0.23313714320363563,
+        0.3696014568059131,
+        0.26820784796979996,
+        0.3835275052773832
+      ],
+      "before": "3.10",
+      "change_type": "modified",
+      "description": "setpoint retuned from 3.10 to 2.79",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_2816eaee1edd",
+      "object_type": "dimension",
+      "page_a": 1,
+      "page_b": 1
+    },
+    {
+      "after": "SEE DWG 41",
+      "bbox_a": null,
+      "bbox_b": [
+        0.8530580606991004,
+        0.7156322054656831,
+        0.9632262105393081,
+        0.7295582539371531
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'SEE DWG 41' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_2580588bb37f",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 1
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.11215681188246783,
+        0.35373745542584045,
+        0.1372657476686964,
+        0.36766348944769967
+      ],
+      "bbox_b": null,
+      "before": "1.1",
+      "change_type": "removed",
+      "description": "setpoint '1.1' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_8af33898d184",
+      "object_type": "dimension",
+      "page_a": 2,
+      "page_b": null
+    },
+    {
+      "after": "516",
+      "bbox_a": [
+        0.21275020424836602,
+        0.6381279145828401,
+        0.24001172632952922,
+        0.6506915622287326
+      ],
+      "bbox_b": [
+        0.21275020424836602,
+        0.6381279374613906,
+        0.23986989658469932,
+        0.6506915622287326
+      ],
+      "before": "607",
+      "change_type": "modified",
+      "description": "quantity changed from 607 to 516",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_cc7e23a3c3c3",
+      "object_type": "dimension",
+      "page_a": 4,
+      "page_b": 4
+    },
+    {
+      "after": "6364",
+      "bbox_a": [
+        0.2082374049168007,
+        0.8414612587052163,
+        0.24451603608972886,
+        0.8540249448834043
+      ],
+      "bbox_b": [
+        0.2379034567266839,
+        0.9014205210245209,
+        0.27406304650846164,
+        0.9139841457918628
+      ],
+      "before": "6364",
+      "change_type": "moved",
+      "description": "quantity '6364' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_c506dda896a2",
+      "object_type": "dimension",
+      "page_a": 4,
+      "page_b": 4
+    },
+    {
+      "after": "1.2",
+      "bbox_a": [
+        0.11333328446531607,
+        0.3188890014031921,
+        0.13844222025154462,
+        0.3328150354250513
+      ],
+      "bbox_b": [
+        0.11333328446531607,
+        0.3188889869535812,
+        0.1383837878697192,
+        0.3328150354250513
+      ],
+      "before": "1.3",
+      "change_type": "modified",
+      "description": "setpoint retuned from 1.3 to 1.2",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_061d639617ae",
+      "object_type": "dimension",
+      "page_a": 6,
+      "page_b": 6
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.7737283644333385,
+        0.14418888092041016,
+        0.8100069831399357,
+        0.15675250930015486
+      ],
+      "bbox_b": null,
+      "before": "2012",
+      "change_type": "removed",
+      "description": "quantity '2012' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_b4d31805fa10",
+      "object_type": "dimension",
+      "page_a": 6,
+      "page_b": null
+    },
+    {
+      "after": "TYP. 64 PLCS",
+      "bbox_a": null,
+      "bbox_b": [
+        0.05230812306779173,
+        0.923001152274488,
+        0.15803915426125875,
+        0.9355647770418299
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'TYP. 64 PLCS' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_0f140d340fea",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 6
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.7849044799804688,
+        0.07012879728066801,
+        0.7930651396707772,
+        0.08148144230698094
+      ],
+      "bbox_b": null,
+      "before": "9",
+      "change_type": "removed",
+      "description": "quantity '9' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_daa3b50ac131",
+      "object_type": "dimension",
+      "page_a": 8,
+      "page_b": null
+    },
+    {
+      "after": "271",
+      "bbox_a": [
+        0.8235347473543454,
+        0.07012879728066801,
+        0.8479654150071487,
+        0.08148144230698094
+      ],
+      "bbox_b": [
+        0.8235347473543454,
+        0.07012879848480225,
+        0.8480404304961857,
+        0.08148144230698094
+      ],
+      "before": "217",
+      "change_type": "modified",
+      "description": "quantity changed from 217 to 271",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_98a8ec459558",
+      "object_type": "dimension",
+      "page_a": 11,
+      "page_b": 11
+    }
+  ],
+  "counts": {
+    "added": 2,
+    "modified": 6,
+    "moved": 2,
+    "removed": 3
+  },
+  "pair_id": "klm-piping-spec",
+  "pid_a": "KLM-PMS-01-RA",
+  "pid_b": "KLM-PMS-01-RB",
+  "provenance": {
+    "base_document": "klm_piping_spec.pdf",
+    "caveat": "These are plausible synthetic revisions, not observed revision history.",
+    "known_artifact": "Replacement text renders in Helvetica rather than the document's original typeface. Font is not used as a matching signal anywhere in the pipeline, so this cannot leak the answer to the delta engine.",
+    "method": "Revision B generated by scripted edits applied with PyMuPDF redaction. Ground truth is recorded from the operations actually applied, so it is exact rather than hand-labelled.",
+    "recipe": {
+      "add": 2,
+      "delete": 3,
+      "modify": 6,
+      "move": 2,
+      "rerender_probes": 3
+    },
+    "revision_a_stats": {
+      "characters": 20360,
+      "page_size_pt": [
+        612,
+        792
+      ],
+      "pages": 12,
+      "vector_paths": 848
+    },
+    "seed": 20260725,
+    "source": "Downloaded 25 July 2026 from https://www.klmtechgroup.com/PDF/ess/PROJECT_STANDARDS_AND_SPECIFICATIONS_piping_materials_Rev01web.pdf -- publicly published engineering standard.",
+    "title": "KLM piping materials engineering standard (12pp specification)"
+  },
+  "source_format": "native_pdf",
+  "unchanged_probes": [
+    {
+      "after": "19",
+      "bbox_a": [
+        0.8652937147352431,
+        0.85702545474274,
+        0.8836406632965687,
+        0.8709514887645992
+      ],
+      "bbox_b": [
+        0.8652937147352431,
+        0.857025440293129,
+        0.8853341174587656,
+        0.8709514887645992
+      ],
+      "before": "19",
+      "change_type": "unchanged",
+      "description": "'19' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_5199b56081d9",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "63",
+      "bbox_a": [
+        0.8652937147352431,
+        0.471268046985973,
+        0.8836406632965687,
+        0.48519411954012787
+      ],
+      "bbox_b": [
+        0.8652937147352431,
+        0.47126807106865776,
+        0.8853341174587656,
+        0.48519411954012787
+      ],
+      "before": "63",
+      "change_type": "unchanged",
+      "description": "'63' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_08db979975c2",
+      "object_type": "dimension",
+      "page_a": 1,
+      "page_b": 1
+    },
+    {
+      "after": "11",
+      "bbox_a": [
+        0.7849044799804688,
+        0.07012879728066801,
+        0.8012982038111468,
+        0.08148144230698094
+      ],
+      "bbox_b": [
+        0.7849044799804688,
+        0.07012879848480225,
+        0.801241602075029,
+        0.08148144230698094
+      ],
+      "before": "11",
+      "change_type": "unchanged",
+      "description": "'11' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_c41810837513",
+      "object_type": "dimension",
+      "page_a": 10,
+      "page_b": 10
+    }
+  ]
+}

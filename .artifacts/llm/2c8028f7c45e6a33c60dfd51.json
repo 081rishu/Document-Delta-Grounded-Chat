@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 14390,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-mini-2024-07-18",
+  "output_tokens": 96,
+  "text": "{\n  \"lines\": [\n    {\n      \"text\": \"(Max1.8 include.BURR)\",\n      \"bbox\": [0, 0, 1000, 100],\n      \"confidence\": 0.9\n    },\n    {\n      \"text\": \"1.6ft0.1\",\n      \"bbox\": [0, 100, 1000, 200],\n      \"confidence\": 0.9\n    }\n  ]\n}"
+}

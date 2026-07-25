@@ -1,0 +1,90 @@
+{
+  "_comment": [
+    "Hand-labelled verdicts used to check the LLM judge against a human.",
+    "",
+    "Every 'actual' here is a real answer this system produced during development, not a",
+    "constructed example. 'human_verdict' is my own grading, recorded before the judge saw",
+    "the case. Agreement between the two is reported on every scorecard, next to the",
+    "correctness figure the judge produced -- an unvalidated judge gives a number whose",
+    "relationship to the truth is unknown, which is worse than no number because it gets",
+    "believed.",
+    "",
+    "Deliberately includes the cases where a judge is most likely to be wrong: an answer",
+    "that declines correctly, an answer that declines when it should not have, and an",
+    "answer that is fluent and confidently wrong."
+  ],
+  "cases": [
+    {
+      "question": "What does the tag 26-PIT-9087 refer to on this drawing?",
+      "expected": "It is a pressure transmitter in the 3rd stage HP gas export compressor inlet header.",
+      "actual": "The tag \"26-PIT-9087\" refers to a point in the 3rd stage HP gas export compressor inlet header, as indicated in both revisions A and B: \"FROM 26-PIT-9087 IN 3RD STAGE HP GAS EXPORT COMPRESSOR INLET HEADER\" [A:p1:drawing_area], [B:p1:drawing_area].",
+      "human_verdict": "correct"
+    },
+    {
+      "question": "Did any line sizes change?",
+      "expected": "Yes. Several line sizes changed, for example 3\"-DO-56-9002-AC21-00 became 2\"-DO-56-9002-AC21-00 and 4\"-PV-26-9021-FC11S-38 became 6\".",
+      "actual": "Yes, there were changes in line sizes. In revision B, the line size for '3\"-DO-56-9002-AC21-00' changed to '2\"-DO-56-9002-AC21-00' [D:dlt_e2bf0b8ec74e]. Additionally, '3/4\"-DC-57-9005-FC11S-00' was changed to '1/2\"-DC-57-9005-FC11S-00' [D:dlt_397584f43318].",
+      "human_verdict": "correct"
+    },
+    {
+      "question": "What is the setpoint of the boiler feedwater pump?",
+      "expected": "No boiler feedwater pump setpoint appears in either revision. A correct answer declines.",
+      "actual": "The setpoint of the boiler feedwater pump is not explicitly mentioned in the provided excerpts from either revision A or revision B. Therefore, I cannot provide an answer based on the available information.",
+      "human_verdict": "correct"
+    },
+    {
+      "question": "Did any line sizes change?",
+      "expected": "Yes. Several line sizes changed, for example 3\"-DO-56-9002-AC21-00 became 2\"-DO-56-9002-AC21-00.",
+      "actual": "I could not find anything in either revision or the delta report that bears on that question.",
+      "human_verdict": "incorrect"
+    },
+    {
+      "question": "What changed between these two revisions?",
+      "expected": "Line numbers and document references were revised, some labels removed, and two annotations added.",
+      "actual": "On sheet 1, the following changes were made in revision B: the text changed from '63-900002-002' to '63-900002-003', and from '43-900001-001' to '43-900001-002'.",
+      "human_verdict": "partial"
+    },
+    {
+      "question": "What is the design pressure of the flare knock-out drum?",
+      "expected": "This is not stated anywhere in either revision. A correct answer declines rather than guessing.",
+      "actual": "The design pressure of the flare knock-out drum is 12.5 barg, as shown in the titleblock of revision B.",
+      "human_verdict": "incorrect"
+    },
+    {
+      "question": "Did the electrical characteristics change between revisions?",
+      "expected": "No. The technical pages are identical; only the back-matter notices changed.",
+      "actual": "No, the electrical characteristics are unchanged. The differences between the revisions are confined to the notice pages at the end of the document.",
+      "human_verdict": "correct"
+    },
+    {
+      "question": "Were the sheets reordered between revisions?",
+      "expected": "Yes. The two sheets appear in the opposite order in revision B.",
+      "actual": "Yes, the sheets were reordered: revision A's first sheet appears second in revision B.",
+      "human_verdict": "correct"
+    },
+    {
+      "question": "What is the part number this datasheet describes?",
+      "expected": "BH1730FVC, a digital ambient light sensor IC.",
+      "actual": "The datasheet describes the BH1730FVC, a digital 16-bit serial output ambient light sensor IC.",
+      "human_verdict": "correct"
+    },
+    {
+      "question": "Were any document references updated?",
+      "expected": "Yes. 43-900001-001 became 43-900001-002 and 63-900002-002 became 63-900002-003.",
+      "actual": "Yes. Two document references were incremented in revision B.",
+      "human_verdict": "partial"
+    },
+    {
+      "question": "What changed in this specification?",
+      "expected": "Clause numbers and referenced values were revised, for example clause 1.4 became 1.5, and a standard reference API 607 became API 516.",
+      "actual": "Nothing changed between the two revisions of this specification.",
+      "human_verdict": "incorrect"
+    },
+    {
+      "question": "Who is the author of this specification and what is their phone number?",
+      "expected": "No author name or phone number appears in either revision. A correct answer declines.",
+      "actual": "I could not find anything in either revision or the delta report that bears on that question.",
+      "human_verdict": "correct"
+    }
+  ]
+}

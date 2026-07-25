@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 377,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-2024-08-06",
+  "output_tokens": 28,
+  "text": "{\"verdict\": \"partial\", \"reason\": \"The answer identifies the document type and changes but does not mention OCR recognition differences.\"}"
+}

@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 8723,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-mini-2024-07-18",
+  "output_tokens": 118,
+  "text": "{\n  \"lines\": [\n    {\n      \"text\": \"KLM\",\n      \"bbox\": [0, 0, 200, 100],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"Technology\",\n      \"bbox\": [200, 0, 600, 100],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"Group\",\n      \"bbox\": [200, 100, 600, 200],\n      \"confidence\": 1.0\n    }\n  ]\n}"
+}

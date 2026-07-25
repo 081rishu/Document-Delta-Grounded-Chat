@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 9010,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-mini-2024-07-18",
+  "output_tokens": 77,
+  "text": "The tag \"26-PIT-9087\" refers to a point in the 3rd stage HP gas export compressor inlet header, as indicated in both revisions A and B: \"FROM 26-PIT-9087 IN 3RD STAGE HP GAS EXPORT COMPRESSOR INLET HEADER\" [A:p1:drawing_area], [B:p1:drawing_area]."
+}

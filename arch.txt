@@ -1,0 +1,326 @@
+====================================================================================
+                 DOCUMENT DELTA & GROUNDED CHAT ARCHITECTURE (v4)
+====================================================================================
+
+                                   INPUT
+                             (PID A, PID B)
+                                      │
+                                      ▼
+                          +----------------------+
+                          |   PID Resolution     |
+                          | bytes + metadata     |
+                          +----------+-----------+
+                                     │
+                                     ▼
+                          +----------------------+
+                          |  Format Detection    |
+                          +----------+-----------+
+                                     │
+             ┌───────────────────────┴────────────────────────┐
+             │                                                │
+             ▼                                                ▼
+ +----------------------------+               +------------------------------+
+ | Native PDF Adapter         |               | Scanned PDF Adapter          |
+ |----------------------------|               |------------------------------|
+ | Text Extraction            |               | Image Preprocessing          |
+ | Vector Extraction          |               | • Deskew                     |
+ | Tables                     |               | • Denoise                    |
+ | Metadata                   |               | Page Rasterisation           |
+ | Image Region Detection     |               | Full-page Image Region       |
+ |  → flagged needs_ocr       |               |  → flagged needs_ocr         |
+ +-------------+--------------+               +--------------+---------------+
+               │                                             │
+               └──────────────────────────────┬──────────────┘
+                                              │
+                                              ▼
+                     +--------------------------------------------------+
+                     |        Raw Document Representation               |
+                     |--------------------------------------------------|
+                     | Pages                                            |
+                     | Text Blocks (+ line/block grouping)              |
+                     | Image Regions (+ needs_ocr, content hash)        |
+                     | Tables                                           |
+                     | Vector Objects                                   |
+                     | Metadata                                         |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                     +--------------------------------------------------+
+                     |          OCR Service (Shared)                    |
+                     |--------------------------------------------------|
+                     | Operates on IMAGE REGIONS, not on formats.       |
+                     |                                                  |
+                     | Gating (deterministic)                           |
+                     | • min region area                                |
+                     | • ink-density / uniformity check                 |
+                     | • dedup by image content hash                    |
+                     |                                                  |
+                     | Recognition (AI, cached)                         |
+                     | • text + boxes + confidence                      |
+                     |                                                  |
+                     | Emits: Text Blocks with OCR confidence           |
+                     | Skips are recorded on the trace, never silent.   |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                     +--------------------------------------------------+
+                     |         Understanding Engine                     |
+                     |--------------------------------------------------|
+                     | Deterministic                                    |
+                     | • Layout Detection                               |
+                     | • OCR Cleanup                                    |
+                     | • Region Segmentation                            |
+                     | • Geometry Aggregation (per region)              |
+                     | • Object Assembly (word → line → object)         |
+                     |                                                  |
+                     | AI / ML (Cached)                                 |
+                     | • Object Classification                          |
+                     | • Symbol Classification (optional)               |
+                     | • Semantic Labeling                              |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                     +--------------------------------------------------+
+                     |        Canonical Representation                  |
+                     |--------------------------------------------------|
+                     | Page                                             |
+                     |  └── Regions                                     |
+                     |       └── Objects                                |
+                     |            • id                                  |
+                     |            • type                                |
+                     |            • bbox                                |
+                     |            • content                             |
+                     |            • attributes                          |
+                     |            • confidence                          |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                     +--------------------------------------------------+
+                     |             Alignment Engine                     |
+                     |--------------------------------------------------|
+                     | Stage 1: Registration                            |
+                     | • Scale / Rotation / Translation                 |
+                     | • Page Registration (ECC / ORB)                  |
+                     |                                                  |
+                     | Stage 2: Correspondence                          |
+                     | • Page Matching (never assumes i → i)            |
+                     | • Region Matching                                |
+                     | • Object Correspondence                          |
+                     | • Image Region Comparison (SSIM/OpenCV)          |
+                     |                                                  |
+                     | Output                                           |
+                     | • Match Score + runner-up margin                 |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                     +--------------------------------------------------+
+                     |               Delta Engine                       |
+                     |--------------------------------------------------|
+                     | Added                                            |
+                     | Removed                                          |
+                     | Modified                                         |
+                     | Moved                                            |
+                     | Change Classification                            |
+                     | Final Confidence                                 |
+                     +-------------------------+------------------------+
+                                               │
+                         ┌─────────────────────┴─────────────────────┐
+                         ▼                                           ▼
+          +------------------------------+          +------------------------------+
+          | Human Report                 |          | Machine Report               |
+          | Markdown / HTML              |          | JSON                         |
+          +--------------+---------------+          +--------------+---------------+
+                         └─────────────────────┬─────────────────────┘
+                                               ▼
+                     +--------------------------------------------------+
+                     |             Retrieval Layer                      |
+                     |--------------------------------------------------|
+                     | Revision A                                       |
+                     | Revision B                                       |
+                     | Delta Report                                     |
+                     | Delta JSON                                       |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                     +--------------------------------------------------+
+                     |               Grounded Chat                      |
+                     |--------------------------------------------------|
+                     | Query                                            |
+                     | Retrieve Evidence                                |
+                     | LLM                                              |
+                     | Answer + Source Citations                        |
+                     +-------------------------+------------------------+
+                                               │
+                                               ▼
+                                    Final Response
+
+
+====================================================================================
+                    ARTIFACT STORE (Shared Infrastructure)
+====================================================================================
+
+                          +--------------------------------+
+                          |         Artifact Store          |
+                          |--------------------------------|
+                          | Registered Images              |
+                          | Page Rasters                   |
+                          | OCR Output                     |
+                          | Raw Parse                      |
+                          | Canonical Representation        |
+                          | LLM/VLM Cache                  |
+                          | Delta Reports                  |
+                          | Retrieval Index / Embeddings   |
+                          +--------------------------------+
+
+          ↑            ↑            ↑            ↑            ↑
+      Parsing         OCR      Understanding  Alignment    Retrieval
+          └────────────── Read / Write Shared Artifacts ──────────────┘
+
+
+====================================================================================
+                    OBSERVABILITY (Cross-Cutting)
+====================================================================================
+
+Every request receives a Trace ID.
+
+Trace Flow
+
+PID Resolve
+    ↓
+Parsing
+    ↓
+OCR
+    ↓
+Understanding
+    ↓
+Alignment
+    ↓
+Delta
+    ↓
+Retrieval
+    ↓
+LLM
+    ↓
+Response
+
+Capture
+
+• Stage latency
+• OCR confidence
+• OCR regions skipped (and why)
+• Cache hit / miss
+• Match score
+• Delta confidence
+• Prompt / Completion tokens
+• Model + Version
+• Estimated Cost
+• Structured JSON logs
+• Failure reason
+• Retry count
+
+Suggested Stack
+
+• Homegrown JSONL tracer (one file per request, zero setup for a reviewer)
+• Structured JSON logging
+
+
+====================================================================================
+                        EVALUATION HARNESS
+====================================================================================
+
+Ground Truth Dataset
+        │
+        ▼
+Document Pair
+        │
+        ├──────────────► Expected Delta  (declares its own granularity:
+        │                                 object / section / page)
+        └──────────────► Expected QA
+
+Also: Unchanged Probes — content that did NOT change.
+Anything reported against a probe is a false positive.
+
+Evaluation
+
+Predicted Delta
+
+• Precision
+• Recall
+• F1
+• Scored per granularity; weaker labels never inflate stronger ones
+
+Predicted QA
+
+• Correctness
+• Groundedness
+• Citation Accuracy
+• Hallucination Rate
+
+LLM Judge
+
+↓
+
+Human Validation Sample
+
+↓
+
+Judge Agreement Score
+
+Historical Results
+
+Run #21
+↓
+
+Run #22
+↓
+
+Regression Report
+
+Output
+
+make eval
+
+↓
+
+Scorecard
+
+• Delta Precision / Recall / F1
+• QA Accuracy
+• Citation Accuracy
+• Judge Agreement
+• Failure Cases
+• Avg Latency
+• Avg Cost
+• Regression vs Previous Run
+
+
+====================================================================================
+                           DESIGN PRINCIPLES
+====================================================================================
+
+✓ Format adapters expose a common interface.
+✓ Adapters extract; they never interpret. All semantics live downstream.
+✓ Adapters perform only single-document preprocessing.
+✓ OCR is a REGION-level service, not a format-level one.
+    A scanned page is just the degenerate case: one image region covering the
+    whole page. A native PDF with an embedded figure needs OCR too, and treating
+    OCR as something only the scanned adapter does would silently miss every
+    label inside every diagram.
+✓ Registration is a two-document operation inside Alignment.
+✓ Page matching never assumes sheet i maps to sheet i.
+✓ AI usage is isolated to OCR, semantic understanding, and chat.
+✓ LLM/VLM outputs are cached using input hashes.
+✓ Structural delta is deterministic and reproducible.
+✓ Parsing happens once; artifacts are reused.
+✓ Artifact Store is shared infrastructure, not a pipeline stage.
+✓ Alignment proceeds hierarchically (Page → Region → Object).
+✓ Confidence propagates from OCR → Matching → Delta.
+✓ Vector geometry is aggregated per region, never promoted to per-path objects.
+✓ Coordinates are normalised to [0,1] per page, origin top-left.
+✓ Skipped work is recorded, never silent.
+✓ Reports are both human- and machine-readable.
+✓ Every answer is grounded with citations.
+✓ Every stage is observable.
+✓ Every evaluation run is comparable to previous runs.
+✓ Ground truth declares its own granularity and is verified, not trusted.
+✓ LLM-as-Judge is validated against human-labeled samples.

@@ -1,0 +1,707 @@
+{
+  "chat": {
+    "available": true,
+    "citation_rate": 0.9,
+    "correctness": 0.6667,
+    "groundedness": 1.0,
+    "hallucinated_citations": 0,
+    "questions": 12,
+    "records": [
+      {
+        "answer": "In revision B, the following changes were made compared to revision A: \n\n1. The text '63-900002-002' was changed to '63-900002-003' [D:dlt_412e2148484b].\n2. The text '43-900001-001' was changed to '43-900001-002' [D:dlt_7e8d5bab0f1b].\n3. The text '3\"-DO-56-9002-AC21-00' was changed to '2\"-DO-56-9002-AC21-00' [D:dlt_e2bf0b8ec74e].\n4. The text '4\"-PV-26-9021-FC11S-38' was changed to '6\"-PV-26-9021-FC11S-38' [D:dlt_c77a3c4468d5].\n5. The text '3/4\"-DC-57-9005-FC11S-00' was changed to '1/2\"-DC-57-9005-FC11S-00' [D:dlt_397584f43318].\n6. The text '3\"-WC-40-9000-AC21-00' was removed [D:dlt_45dcd3388f84].\n7. The dimension '4\"' was removed [D:dlt_4a80d1317925].\n8. The text '56-900001-006' was removed [D:dlt_c916cbaf5ece].\n9. The text 'SEE DWG 45' was added [D:dlt_16750f61d9e9].\n10. The symbol '27-PY-0001BB' was moved [D:dlt_18c0eafc220b].\n11. The dimension '3\"' was moved [D:dlt_428a37748070].\n12. The text 'HOLD 38' was added [D:dlt_4f22fb026dcc].",
+        "citations": [
+          "D:dlt_412e2148484b",
+          "D:dlt_7e8d5bab0f1b",
+          "D:dlt_e2bf0b8ec74e",
+          "D:dlt_c77a3c4468d5",
+          "D:dlt_397584f43318",
+          "D:dlt_45dcd3388f84",
+          "D:dlt_4a80d1317925",
+          "D:dlt_c916cbaf5ece",
+          "D:dlt_16750f61d9e9",
+          "D:dlt_18c0eafc220b",
+          "D:dlt_428a37748070",
+          "D:dlt_4f22fb026dcc"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_001",
+        "invalid_citations": [],
+        "pair_id": "export-gas-pid",
+        "question": "What changed between these two revisions?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.5,
+        "verdict": "partial",
+        "verdict_reason": "The actual answer omits the removal of some labels, which the expected answer treats as important."
+      },
+      {
+        "answer": "Yes, the size of line 4\"-PV-26-9021-FC11S-38 changed from \"4\"\" to \"6\"\" in the revised document. The delta report states that the text changed from '4\"-PV-26-9021-FC11S-38' to '6\"-PV-26-9021-FC11S-38' [D:dlt_c77a3c4468d5].",
+        "citations": [
+          "D:dlt_c77a3c4468d5"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_002",
+        "invalid_citations": [],
+        "pair_id": "export-gas-pid",
+        "question": "Did the size of line 4\"-PV-26-9021-FC11S-38 change?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.5,
+        "verdict": "partial",
+        "verdict_reason": "The answer confirms the size change but does not specify that it occurred in revision B."
+      },
+      {
+        "answer": "The tag 26-PIT-9087 refers to a point in the 3RD STAGE HP GAS EXPORT COMPRESSOR INLET HEADER, as indicated in both revisions A and B: \"FROM 26-PIT-9087 IN 3RD STAGE HP GAS EXPORT COMPRESSOR INLET HEADER\" [A:p1:drawing_area], [B:p1:drawing_area]. The specific function or measurement associated with this tag is not detailed in the provided excerpts.",
+        "citations": [
+          "A:p1:drawing_area",
+          "B:p1:drawing_area"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_003",
+        "invalid_citations": [],
+        "pair_id": "export-gas-pid",
+        "question": "What does the tag 26-PIT-9087 refer to on this drawing?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.5,
+        "verdict": "partial",
+        "verdict_reason": "The answer identifies the location but does not specify it is a pressure transmitter."
+      },
+      {
+        "answer": "The design pressure of the flare knock-out drum is not explicitly stated in the provided excerpts from either revision A or revision B. Both revisions mention a design pressure of \"225 BAR G\" for the external system downstream of the compressor, but do not specify this for the flare knock-out drum itself [A:p1:drawing_area][B:p1:drawing_area].",
+        "citations": [
+          "A:p1:drawing_area",
+          "B:p1:drawing_area"
+        ],
+        "cited": true,
+        "expect_refusal": true,
+        "grounded": true,
+        "id": "qa_004",
+        "invalid_citations": [],
+        "pair_id": "export-gas-pid",
+        "question": "What is the design pressure of the flare knock-out drum?",
+        "refusal_correct": false,
+        "refused": false,
+        "score": 1.0,
+        "verdict": "correct",
+        "verdict_reason": "The answer correctly states that the design pressure of the flare knock-out drum is not specified in the revisions."
+      },
+      {
+        "answer": "Yes, there were document references updated. The reference changed from '63-900002-002' to '63-900002-003' [D:dlt_412e2148484b], and from '43-900001-001' to '43-900001-002' [D:dlt_7e8d5bab0f1b]. Additionally, a new reference 'SEE DWG 45' was added [D:dlt_16750f61d9e9].",
+        "citations": [
+          "D:dlt_412e2148484b",
+          "D:dlt_7e8d5bab0f1b",
+          "D:dlt_16750f61d9e9"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_005",
+        "invalid_citations": [],
+        "pair_id": "export-gas-pid",
+        "question": "Were any document references updated?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 1.0,
+        "verdict": "correct",
+        "verdict_reason": "The actual answer correctly identifies the updated document references."
+      },
+      {
+        "answer": "Between revision A and revision B, the following changes were made on sheet 22: \n\n1. The copyright year was updated from \"\u00a9 2012 ROHM Co., Ltd. All rights reserved.\" to \"\u00a9 2014 ROHM Co., Ltd. All rights reserved.\" [D:dlt_4333fd1bef7f].\n2. The text \"information, ROHM shall bear no responsibility for such damage.\" was replaced with \"[c] the Products are exposed to direct sunshine or condensation\" [D:dlt_98cbda7beaef].\n3. The text \"Great care was taken in ensuring the accuracy of the information specified in this document.\" was replaced with \"[a] the Products are exposed to sea winds or corrosive gases, including Cl2, H2S, NH3, SO2, and NO2\" [D:dlt_fb1c04821b80].\n\nNo changes were noted on sheets 10, 12, and 19 between the two revisions [A:p10:table], [A:p12:body], [A:p19:notes].",
+        "citations": [
+          "D:dlt_4333fd1bef7f",
+          "D:dlt_98cbda7beaef",
+          "D:dlt_fb1c04821b80",
+          "A:p10:table",
+          "A:p12:body",
+          "A:p19:notes"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_006",
+        "invalid_citations": [],
+        "pair_id": "rohm-datasheet",
+        "question": "What changed between these two revisions of the datasheet?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.5,
+        "verdict": "partial",
+        "verdict_reason": "The actual answer identifies changes in the legal notice but does not clearly state that the technical content is unchanged."
+      },
+      {
+        "answer": "The electrical characteristics did not change between revisions A and B, as both revisions contain the same statement: \"\u25cf Electrical Characteristics ( V CC = 3.0V, V DVI = 3.0V, Ta = 25 \u2103 , unless otherwise noted )\" [A:p2:body], [B:p2:body]. The excerpts provided do not indicate any modifications to the electrical characteristics themselves.",
+        "citations": [
+          "A:p2:body",
+          "B:p2:body"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_007",
+        "invalid_citations": [],
+        "pair_id": "rohm-datasheet",
+        "question": "Did the electrical characteristics change between revisions?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 1.0,
+        "verdict": "correct",
+        "verdict_reason": "The answer correctly states that the electrical characteristics did not change between revisions."
+      },
+      {
+        "answer": "The excerpts provided do not contain the specific part number described in the datasheet. Both revisions A and B include a section for \"Part Number\" in table format, but the actual part number is represented as \"XXXX\" in both revisions [A:p10:table], [B:p10:table].",
+        "citations": [
+          "A:p10:table",
+          "B:p10:table"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_008",
+        "invalid_citations": [],
+        "pair_id": "rohm-datasheet",
+        "question": "What is the part number this datasheet describes?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 1.0,
+        "verdict": "correct",
+        "verdict_reason": "The actual answer correctly states that the part number is not provided in the excerpts."
+      },
+      {
+        "answer": "In revision B, the following changes were made compared to revision A: \n\n1. The dimension on sheet 7 changed from '1.3' to '1.2' [D:dlt_0f0fc2753b4c].\n2. The text on sheet 5 changed from 'API 607' to 'API' [D:dlt_92a1276f2023].\n3. The table cell on sheet 7 changed from 'July 2012' to 'July' [D:dlt_9b792df13930].\n4. The text on sheet 2 changed from '3.10 Hub Connectors' to 'Hub Connectors' [D:dlt_902e1f8a94e4].\n5. Various table cells on sheets 1, 9, and 12 were modified to remove the page numbers [D:dlt_a124442d7066], [D:dlt_82b11af8b502], [D:dlt_820fbd0aa9fb], [D:dlt_8cab5bd2f2f1].\n6. The text on sheet 1 changed from '1.4 Pipe Wall Thickness Allowance' to 'Pipe Wall Thickness Allowance' [D:dlt_f2a8418f963f].",
+        "citations": [
+          "D:dlt_0f0fc2753b4c",
+          "D:dlt_92a1276f2023",
+          "D:dlt_9b792df13930",
+          "D:dlt_902e1f8a94e4",
+          "D:dlt_a124442d7066",
+          "D:dlt_82b11af8b502",
+          "D:dlt_820fbd0aa9fb",
+          "D:dlt_8cab5bd2f2f1",
+          "D:dlt_f2a8418f963f"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_009",
+        "invalid_citations": [],
+        "pair_id": "klm-piping-spec",
+        "question": "What changed in this specification?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.5,
+        "verdict": "partial",
+        "verdict_reason": "The answer identifies changes but misses the addition of an annotation and the specific change of API 607 to API 516."
+      },
+      {
+        "answer": "The excerpts provided do not contain information about the author of the specification or their phone number. Therefore, I cannot provide that information.",
+        "citations": [],
+        "cited": false,
+        "expect_refusal": true,
+        "grounded": true,
+        "id": "qa_010",
+        "invalid_citations": [],
+        "pair_id": "klm-piping-spec",
+        "question": "Who is the author of this specification and what is their phone number?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 1.0,
+        "verdict": "correct",
+        "verdict_reason": "The answer correctly states that the author and phone number are not provided."
+      },
+      {
+        "answer": "The excerpts do not provide information about the order of the sheets between revisions. Therefore, I cannot determine if the sheets were reordered between revision A and revision B.",
+        "citations": [],
+        "cited": false,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_011",
+        "invalid_citations": [],
+        "pair_id": "two-sheet-set",
+        "question": "Were the sheets reordered between revisions?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.0,
+        "verdict": "incorrect",
+        "verdict_reason": "The actual answer incorrectly claims that the information is not available, while the expected answer confirms the sheets were reordered."
+      },
+      {
+        "answer": "The document is a P&ID (Piping and Instrumentation Diagram). In revision B, changes include modifying the note about the suction strainer to \"SUCTION STRAINER (CO) UPSTREAM AND 2X DOWNSTREAM OF DESIGN DP AND CO (COMPRESSOR VENDOR)\" from \"PRESSURE IS CONTROLLED BY SUCTION STRAINER (CONNECTION UPSTREAM AND 2xD DOWNSTREAM)\" [D:dlt_e527908df03f], and removing notes such as \"36. THIS P&ID CONTAINS DCN-KP-0839-2/097\" [D:dlt_04246273fd74].",
+        "citations": [
+          "D:dlt_e527908df03f",
+          "D:dlt_04246273fd74"
+        ],
+        "cited": true,
+        "expect_refusal": false,
+        "grounded": true,
+        "id": "qa_012",
+        "invalid_citations": [],
+        "pair_id": "lift-gas-pid-scanned",
+        "question": "What kind of document is this and what changed?",
+        "refusal_correct": true,
+        "refused": false,
+        "score": 0.5,
+        "verdict": "partial",
+        "verdict_reason": "The answer identifies the document type and changes but does not mention OCR recognition differences."
+      }
+    ],
+    "refusal_accuracy": 0.9167
+  },
+  "config_fingerprint": "c7f7dfd293d11a98",
+  "delta": {
+    "at_review_threshold": {
+      "by_format": {
+        "native_pdf": {
+          "f1": 0.5243,
+          "fn": 11,
+          "fp": 38,
+          "precision": 0.4154,
+          "recall": 0.7105,
+          "tp": 27
+        },
+        "scanned_pdf": {
+          "f1": 0.0581,
+          "fn": 5,
+          "fp": 222,
+          "precision": 0.0306,
+          "recall": 0.5833,
+          "tp": 7
+        }
+      },
+      "overall": {
+        "f1": 0.1977,
+        "fn": 16,
+        "fp": 260,
+        "precision": 0.1156,
+        "recall": 0.68,
+        "tp": 34
+      },
+      "probes": {
+        "total": 31,
+        "violations": 3
+      }
+    },
+    "per_pair": [
+      {
+        "by_change_type": {
+          "added": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "modified": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 5
+          },
+          "moved": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "removed": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 3
+          }
+        },
+        "granularity": [
+          "object"
+        ],
+        "missed": [],
+        "overall": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "pair_id": "export-gas-pid",
+        "probes": {
+          "total": 3,
+          "violations": 1
+        },
+        "source_format": "native_pdf",
+        "spurious": []
+      },
+      {
+        "by_change_type": {
+          "added": {
+            "f1": 0.3636,
+            "fn": 0,
+            "fp": 7,
+            "precision": 0.2222,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "modified": {
+            "f1": 0.1333,
+            "fn": 5,
+            "fp": 8,
+            "precision": 0.1111,
+            "recall": 0.1667,
+            "tp": 1
+          },
+          "moved": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "removed": {
+            "f1": 0.4,
+            "fn": 2,
+            "fp": 1,
+            "precision": 0.5,
+            "recall": 0.3333,
+            "tp": 1
+          }
+        },
+        "granularity": [
+          "object"
+        ],
+        "missed": [
+          "modified: '7' -> '8'",
+          "modified: '1.4' -> '1.5'",
+          "moved: '217' -> '217'",
+          "modified: '3.10' -> '2.79'",
+          "modified: '607' -> '516'",
+          "moved: '6364' -> '6364'",
+          "removed: '2012' -> None",
+          "removed: '9' -> None",
+          "modified: '217' -> '271'"
+        ],
+        "overall": {
+          "f1": 0.2353,
+          "fn": 9,
+          "fp": 17,
+          "precision": 0.1905,
+          "recall": 0.3077,
+          "tp": 4
+        },
+        "pair_id": "klm-piping-spec",
+        "probes": {
+          "total": 3,
+          "violations": 0
+        },
+        "source_format": "native_pdf",
+        "spurious": [
+          "modified: '1.4 Pipe Wall Thickness Allowance' -> 'Pipe Wall Thickness Allowance' (confidence 0.98)",
+          "modified: 'Page : 1 of 217' -> 'Page : 1 of' (confidence 0.97)",
+          "added: None -> '8' (confidence 0.90)",
+          "moved: 'TABLE OF CONTENTS' -> 'TABLE OF CONTENTS' (confidence 0.87)",
+          "added: None -> '217' (confidence 0.69)",
+          "removed: '7' -> None (confidence 0.58)",
+          "modified: '3.10 Hub Connectors' -> 'Hub Connectors' (confidence 0.94)",
+          "added: None -> '2.79' (confidence 0.61)",
+          "added: None -> '516' (confidence 0.62)",
+          "modified: 'API 607' -> 'API' (confidence 0.51)",
+          "modified: 'July 2012' -> 'July' (confidence 0.90)",
+          "modified: 'Page : 9 of 217' -> 'Page : of 217' (confidence 1.00)",
+          "added: None -> 'of 217' (confidence 0.90)",
+          "added: None -> '11' (confidence 0.90)",
+          "modified: 'Page : 11 of 217' -> 'Page :' (confidence 0.66)",
+          "modified: 'Page : 12 of 217' -> 'Page : 12 of' (confidence 0.97)",
+          "added: None -> '271' (confidence 0.90)"
+        ]
+      },
+      {
+        "by_change_type": {
+          "added": {
+            "f1": 0.0588,
+            "fn": 0,
+            "fp": 64,
+            "precision": 0.0303,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "modified": {
+            "f1": 0.0625,
+            "fn": 3,
+            "fp": 57,
+            "precision": 0.0339,
+            "recall": 0.4,
+            "tp": 2
+          },
+          "moved": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "removed": {
+            "f1": 0.0561,
+            "fn": 0,
+            "fp": 101,
+            "precision": 0.0288,
+            "recall": 1.0,
+            "tp": 3
+          }
+        },
+        "granularity": [
+          "object"
+        ],
+        "missed": [
+          "modified: '26-PY-9077A' -> '26-PY-9075A'",
+          "modified: '43-900001-001' -> '43-900001-002'",
+          "modified: '3\"-DO-56-9009-AC21-00' -> '4\"-DO-56-9009-AC21-00'",
+          "moved: '3/4\"' -> '3/4\"'",
+          "moved: '56-900001-006' -> '56-900001-006'"
+        ],
+        "overall": {
+          "f1": 0.0581,
+          "fn": 5,
+          "fp": 222,
+          "precision": 0.0306,
+          "recall": 0.5833,
+          "tp": 7
+        },
+        "pair_id": "lift-gas-pid-scanned",
+        "probes": {
+          "total": 3,
+          "violations": 2
+        },
+        "source_format": "scanned_pdf",
+        "spurious": [
+          "removed: '43-90002-001' -> None (confidence 0.85)",
+          "removed: '1/2\"-PL-26-9170-GC1105' -> None (confidence 0.85)",
+          "removed: '57-900001-002' -> None (confidence 0.85)",
+          "modified: '26-000006-001' -> '26-000004-001' (confidence 0.84)",
+          "modified: '26GT9170' -> '26GT9177' (confidence 0.81)",
+          "modified: 'FROM 26-PIT-9077 IN 3RD STAGE HP GAS LIFT' -> 'FROM 26-PIT-9077 IN 3RD STAGE HP GAS LIFT COMPRESSOR DISCHARGE' (confidence 0.80)",
+          "modified: 'BOTTOM ENTRY SUCTION.' -> 'BOTTOM ENTRY FOR SUCTION.' (confidence 0.77)",
+          "removed: 'NOTE 35' -> None (confidence 0.77)",
+          "removed: '36. THIS P&ID CONTAINS DCN-KP-0839-2/097.' -> None (confidence 0.77)",
+          "added: None -> '2G3' (confidence 0.77)",
+          "removed: '6\"-VF-43-9029-AC21S-00' -> None (confidence 0.77)",
+          "removed: '26GT9170' -> None (confidence 0.77)",
+          "added: None -> 'CASE AS CORRESPONDING.' (confidence 0.77)",
+          "removed: '1\"GTGC11' -> None (confidence 0.77)",
+          "added: None -> '2500#' (confidence 0.77)",
+          "added: None -> 'DSS' (confidence 0.77)",
+          "removed: '4\"BLGC61' -> None (confidence 0.77)",
+          "added: None -> '3\"-PV-26-9126-GD205-03' (confidence 0.77)",
+          "removed: 'L:125' -> None (confidence 0.77)",
+          "removed: '26GT9170' -> None (confidence 0.77)"
+        ]
+      },
+      {
+        "by_change_type": {
+          "added": {
+            "f1": 0.8,
+            "fn": 0,
+            "fp": 1,
+            "precision": 0.6667,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "modified": {
+            "f1": 0.0,
+            "fn": 1,
+            "fp": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "removed": {
+            "f1": 0.0,
+            "fn": 0,
+            "fp": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "tp": 0
+          }
+        },
+        "granularity": [
+          "page",
+          "section"
+        ],
+        "missed": [
+          "modified: None -> None"
+        ],
+        "overall": {
+          "f1": 0.1538,
+          "fn": 1,
+          "fp": 21,
+          "precision": 0.087,
+          "recall": 0.6667,
+          "tp": 2
+        },
+        "pair_id": "rohm-datasheet",
+        "probes": {
+          "total": 20,
+          "violations": 0
+        },
+        "source_format": "native_pdf",
+        "spurious": [
+          "added: None -> 'JAPAN, USA, EU, CHINA, CLASS \u2162, CLASS \u2162, CLASS \u2161 b, CLASS \u2162, CLASS \u2163, CLASS \u2162, 2. ROHM designs and manufactures its Products subject to strict quality control system. However, semiconductor, products can fail or malfunction at a certain rate. Please be sure to implement, at your own responsibilities, adequate...' (confidence 0.95)",
+          "removed: 'http://www.rohm.com/contact/' -> None (confidence 1.00)",
+          "removed: 'N o t e s' -> None (confidence 0.68)",
+          "removed: 'ROHM Customer Support System' -> None (confidence 0.58)",
+          "removed: 'consent of ROHM Co.,Ltd.' -> None (confidence 0.57)",
+          "removed: 'equipment or devices (such as audio visual equipment, office-automation equipment, commu-' -> None (confidence 0.56)",
+          "removed: 'which can be obtained from ROHM upon request.' -> None (confidence 0.53)",
+          "removed: 'While ROHM always makes efforts to enhance the quality and reliability of its Products, a' -> None (confidence 0.53)",
+          "removed: 'The technical information specified herein is intended only to show the typical functions of and' -> None (confidence 0.53)",
+          "removed: 'The content specified herein is subject to change for improvement without notice.' -> None (confidence 0.52)",
+          "removed: 'shall bear no responsibility whatsoever for your use of any Product outside of the prescribed' -> None (confidence 0.52)",
+          "removed: 'The Products specified in this document are intended to be used with general-use electronic' -> None (confidence 0.51)",
+          "removed: 'system which requires an extremely high level of reliability the failure or malfunction of which' -> None (confidence 0.51)",
+          "removed: 'nication devices, electronic appliances and amusement devices).' -> None (confidence 0.50)",
+          "removed: 'obtain a license or permit under the Law.' -> None (confidence 0.50)",
+          "removed: 'be taken into account when designing circuits for mass production.' -> None (confidence 0.50)",
+          "removed: 'scope or not in accordance with the instruction manual.' -> None (confidence 0.50)",
+          "modified: '\u00a9 2012 ROHM Co., Ltd. All rights reserved.' -> '\u00a9 2014 ROHM Co., Ltd. All rights reserved.' (confidence 1.00)",
+          "modified: 'geometry:body' -> 'geometry:body' (confidence 0.98)",
+          "modified: 'information, ROHM shall bear no responsibility for such damage.' -> '[c] the Products are exposed to direct sunshine or condensation' (confidence 0.77)"
+        ]
+      },
+      {
+        "by_change_type": {
+          "added": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "modified": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "moved": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "removed": {
+            "f1": 0.6667,
+            "fn": 1,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "tp": 1
+          }
+        },
+        "granularity": [
+          "object"
+        ],
+        "missed": [
+          "removed: '26-PY-9077A' -> None"
+        ],
+        "overall": {
+          "f1": 0.9474,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tp": 9
+        },
+        "pair_id": "two-sheet-set",
+        "probes": {
+          "total": 2,
+          "violations": 0
+        },
+        "source_format": "native_pdf",
+        "spurious": []
+      }
+    ],
+    "unfiltered": {
+      "by_format": {
+        "native_pdf": {
+          "f1": 0.4118,
+          "fn": 10,
+          "fp": 70,
+          "precision": 0.2857,
+          "recall": 0.7368,
+          "tp": 28
+        },
+        "scanned_pdf": {
+          "f1": 0.0377,
+          "fn": 5,
+          "fp": 352,
+          "precision": 0.0195,
+          "recall": 0.5833,
+          "tp": 7
+        }
+      },
+      "overall": {
+        "f1": 0.1381,
+        "fn": 15,
+        "fp": 422,
+        "precision": 0.0766,
+        "recall": 0.7,
+        "tp": 35
+      },
+      "probes": {
+        "total": 31,
+        "violations": 3
+      }
+    }
+  },
+  "duration_s": 12.4,
+  "judge_validation": {
+    "agreement": 0.8333,
+    "available": true,
+    "cases": 12,
+    "disagreements": [
+      {
+        "human": "correct",
+        "judge": "partial",
+        "judge_reason": "The answer identifies the location but does not specify it is a pressure transmitter.",
+        "question": "What does the tag 26-PIT-9087 refer to on this drawing?"
+      },
+      {
+        "human": "correct",
+        "judge": "partial",
+        "judge_reason": "The answer omits the change from 4\" to 6\" for '4\"-PV-26-9021-FC11S-38'.",
+        "question": "Did any line sizes change?"
+      }
+    ]
+  },
+  "models": {
+    "chat": "gpt-4o-mini",
+    "judge": "gpt-4o",
+    "vision": "gpt-4o-mini"
+  },
+  "pairs_scored": [
+    "export-gas-pid",
+    "klm-piping-spec",
+    "lift-gas-pid-scanned",
+    "rohm-datasheet",
+    "two-sheet-set"
+  ],
+  "review_threshold": 0.5,
+  "timestamp": "2026-07-25T15:26:35+00:00"
+}

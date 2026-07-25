@@ -1,0 +1,104 @@
+{
+  "pids": {
+    "EXP-PID-26-RA": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "export-gas-pid",
+        "provenance": "Supplied with the assignment brief by email, 24 July 2026. Revision A is the file as received, unmodified.",
+        "title": "Export Gas Compressor P&ID"
+      },
+      "path": "export-gas-pid/export-gas-pid_revA.pdf",
+      "revision_label": "A"
+    },
+    "EXP-PID-26-RB": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "export-gas-pid",
+        "provenance": "Supplied with the assignment brief by email, 24 July 2026. Revision A is the file as received, unmodified.",
+        "title": "Export Gas Compressor P&ID"
+      },
+      "path": "export-gas-pid/export-gas-pid_revB.pdf",
+      "revision_label": "B"
+    },
+    "KLM-PMS-01-RA": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "klm-piping-spec",
+        "provenance": "Downloaded 25 July 2026 from https://www.klmtechgroup.com/PDF/ess/PROJECT_STANDARDS_AND_SPECIFICATIONS_piping_materials_Rev01web.pdf -- publicly published engineering standard.",
+        "title": "KLM piping materials engineering standard (12pp specification)"
+      },
+      "path": "klm-piping-spec/klm-piping-spec_revA.pdf",
+      "revision_label": "A"
+    },
+    "KLM-PMS-01-RB": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "klm-piping-spec",
+        "provenance": "Downloaded 25 July 2026 from https://www.klmtechgroup.com/PDF/ess/PROJECT_STANDARDS_AND_SPECIFICATIONS_piping_materials_Rev01web.pdf -- publicly published engineering standard.",
+        "title": "KLM piping materials engineering standard (12pp specification)"
+      },
+      "path": "klm-piping-spec/klm-piping-spec_revB.pdf",
+      "revision_label": "B"
+    },
+    "LFT-PID-27-RA": {
+      "format": "scanned_pdf",
+      "metadata": {
+        "pair_id": "lift-gas-pid-scanned",
+        "provenance": "Supplied with the assignment brief by email, 24 July 2026. Both revisions rendered to raster and degraded to simulate a scan; neither has a text layer.",
+        "title": "Lift Gas Compressor P&ID (scanned)"
+      },
+      "path": "lift-gas-pid-scanned/lift-gas-pid-scanned_revA.pdf",
+      "revision_label": "A"
+    },
+    "LFT-PID-27-RB": {
+      "format": "scanned_pdf",
+      "metadata": {
+        "pair_id": "lift-gas-pid-scanned",
+        "provenance": "Supplied with the assignment brief by email, 24 July 2026. Both revisions rendered to raster and degraded to simulate a scan; neither has a text layer.",
+        "title": "Lift Gas Compressor P&ID (scanned)"
+      },
+      "path": "lift-gas-pid-scanned/lift-gas-pid-scanned_revB.pdf",
+      "revision_label": "B"
+    },
+    "ROHM-BH1730FVC-R2012": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "rohm-datasheet",
+        "provenance": "Two published revisions of the same ROHM datasheet, obtained 25 July 2026. Revision A carries the 2012 notice page; revision B carries the 2014 notices and two additional pages. Neither document was modified.",
+        "title": "ROHM BH1730FVC ambient light sensor datasheet (genuine revision pair)"
+      },
+      "path": "rohm-datasheet/rohm-datasheet_revA.pdf",
+      "revision_label": "A"
+    },
+    "ROHM-BH1730FVC-R2014": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "rohm-datasheet",
+        "provenance": "Two published revisions of the same ROHM datasheet, obtained 25 July 2026. Revision A carries the 2012 notice page; revision B carries the 2014 notices and two additional pages. Neither document was modified.",
+        "title": "ROHM BH1730FVC ambient light sensor datasheet (genuine revision pair)"
+      },
+      "path": "rohm-datasheet/rohm-datasheet_revB.pdf",
+      "revision_label": "B"
+    },
+    "SET-PID-2SH-RA": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "two-sheet-set",
+        "provenance": "Constructed by concatenating the two supplied P&IDs into one two-sheet document. Revision B additionally has its two sheets swapped, so sheet matching cannot assume sheet i maps to sheet i.",
+        "title": "Two-sheet drawing set (sheets reordered between revisions)"
+      },
+      "path": "two-sheet-set/two-sheet-set_revA.pdf",
+      "revision_label": "A"
+    },
+    "SET-PID-2SH-RB": {
+      "format": "native_pdf",
+      "metadata": {
+        "pair_id": "two-sheet-set",
+        "provenance": "Constructed by concatenating the two supplied P&IDs into one two-sheet document. Revision B additionally has its two sheets swapped, so sheet matching cannot assume sheet i maps to sheet i.",
+        "title": "Two-sheet drawing set (sheets reordered between revisions)"
+      },
+      "path": "two-sheet-set/two-sheet-set_revB.pdf",
+      "revision_label": "B"
+    }
+  }
+}

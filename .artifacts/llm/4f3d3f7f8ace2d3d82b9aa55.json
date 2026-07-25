@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 25724,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-mini-2024-07-18",
+  "output_tokens": 262,
+  "text": "{\n  \"lines\": [\n    {\n      \"text\": \"1\",\n      \"bbox\": [250, 200, 270, 220],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"2\",\n      \"bbox\": [290, 200, 310, 220],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"3\",\n      \"bbox\": [330, 200, 350, 220],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"4\",\n      \"bbox\": [370, 200, 390, 220],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"5\",\n      \"bbox\": [410, 200, 430, 220],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"6\",\n      \"bbox\": [450, 200, 470, 220],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"/ PIN MARK\",\n      \"bbox\": [220, 240, 320, 260],\n      \"confidence\": 1.0\n    }\n  ]\n}"
+}

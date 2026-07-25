@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 14390,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-mini-2024-07-18",
+  "output_tokens": 127,
+  "text": "{\n  \"lines\": [\n    {\n      \"text\": \"0.5\",\n      \"bbox\": [0, 200, 100, 300],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"0.22\u00b10.05\",\n      \"bbox\": [200, 200, 400, 300],\n      \"confidence\": 1.0\n    },\n    {\n      \"text\": \"0.08\",\n      \"bbox\": [400, 200, 500, 300],\n      \"confidence\": 1.0\n    }\n  ]\n}"
+}

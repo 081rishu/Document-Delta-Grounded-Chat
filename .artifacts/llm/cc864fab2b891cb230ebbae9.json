@@ -1,0 +1,10 @@
+{
+  "finish_reason": "stop",
+  "input_tokens": 250,
+  "metadata": {
+    "attempts": 1
+  },
+  "model": "gpt-4o-2024-08-06",
+  "output_tokens": 27,
+  "text": "{\"verdict\": \"incorrect\", \"reason\": \"The expected answer states that the design pressure is not provided in either revision.\"}"
+}

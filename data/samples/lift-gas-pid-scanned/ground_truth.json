@@ -1,0 +1,405 @@
+{
+  "changes": [
+    {
+      "after": "57-900001-003",
+      "bbox_a": [
+        0.9328966885429786,
+        0.666104640643557,
+        0.9626891218645046,
+        0.6729136849808863
+      ],
+      "bbox_b": [
+        0.9328966885429786,
+        0.6661046111951815,
+        0.9655439045240699,
+        0.6729136849808863
+      ],
+      "before": "57-900001-002",
+      "change_type": "modified",
+      "description": "document reference updated from 57-900001-002 to 57-900001-003",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_5492a27b5ab3",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "8\"-VF-43-9027-AS20S-00",
+      "bbox_a": [
+        0.8364735434377624,
+        0.059263754910358055,
+        0.8872012915879512,
+        0.06607283096132256
+      ],
+      "bbox_b": [
+        0.8364735434377624,
+        0.059263757175617715,
+        0.8914231115876932,
+        0.06607283096132256
+      ],
+      "before": "10\"-VF-43-9027-AS20S-00",
+      "change_type": "modified",
+      "description": "line number revised from 10\"-VF-43-9027-AS20S-00 to 8\"-VF-43-9027-AS20S-00",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_c227faaaacd8",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "26-PY-9075A",
+      "bbox_a": [
+        0.08201511360636085,
+        0.11042767522453979,
+        0.10722500331055508,
+        0.11723674674498497
+      ],
+      "bbox_b": [
+        0.08201511360636085,
+        0.11042767295928013,
+        0.11091237663266142,
+        0.11723674674498497
+      ],
+      "before": "26-PY-9077A",
+      "change_type": "modified",
+      "description": "instrument re-tagged from 26-PY-9077A to 26-PY-9075A",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_526bef705160",
+      "object_type": "symbol",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "43-900001-002",
+      "bbox_a": [
+        0.9328966885429786,
+        0.06439440493912142,
+        0.9626891218645046,
+        0.07120348099008592
+      ],
+      "bbox_b": [
+        0.9328966885429786,
+        0.06439440720438108,
+        0.9655439045240699,
+        0.07120348099008592
+      ],
+      "before": "43-900001-001",
+      "change_type": "modified",
+      "description": "document reference updated from 43-900001-001 to 43-900001-002",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_acf8991a7cf2",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "4\"-DO-56-9009-AC21-00",
+      "bbox_a": [
+        0.8625692244240659,
+        0.7058670877560868,
+        0.9102112892592884,
+        0.712676132093416
+      ],
+      "bbox_b": [
+        0.8625692244240659,
+        0.7058670583077111,
+        0.9156414092257724,
+        0.712676132093416
+      ],
+      "before": "3\"-DO-56-9009-AC21-00",
+      "change_type": "modified",
+      "description": "line number revised from 3\"-DO-56-9009-AC21-00 to 4\"-DO-56-9009-AC21-00",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_faf769e9a9c5",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.03032745502257327,
+        0.15774354912039787,
+        0.06012008372322038,
+        0.16455261157980441
+      ],
+      "bbox_b": null,
+      "before": "26-000006-001",
+      "change_type": "removed",
+      "description": "doc_ref '26-000006-001' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_358e47c7fa3e",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.07748110728740291,
+        0.42225661470318065,
+        0.12582611417089762,
+        0.4290656952846645
+      ],
+      "bbox_b": null,
+      "before": "2\"-WC-40-9037-AC21-00",
+      "change_type": "removed",
+      "description": "line_number '2\"-WC-40-9037-AC21-00' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_f83cac714649",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.5793450881612091,
+        0.2736105295937871,
+        0.5837159945522408,
+        0.28041959205319367
+      ],
+      "bbox_b": null,
+      "before": "2\"",
+      "change_type": "removed",
+      "description": "pipe_size '2\"' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_b152e2dbc8f0",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": "3/4\"",
+      "bbox_a": [
+        0.3917380332146043,
+        0.32021384341133463,
+        0.40040769024519834,
+        0.32702292399281846
+      ],
+      "bbox_b": [
+        0.40452957187607586,
+        0.36542878619699215,
+        0.41292965909612,
+        0.372237859982697
+      ],
+      "before": "3/4\"",
+      "change_type": "moved",
+      "description": "pipe_size '3/4\"' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_f4318130ec73",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "56-900001-006",
+      "bbox_a": [
+        0.9328966885429786,
+        0.7594537802943141,
+        0.9626891218645046,
+        0.7662628246316434
+      ],
+      "bbox_b": [
+        0.9139227605507496,
+        0.8164731112669121,
+        0.9465699765318409,
+        0.823282185052617
+      ],
+      "before": "56-900001-006",
+      "change_type": "moved",
+      "description": "doc_ref '56-900001-006' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_e57b5394f315",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "SEE DWG 59",
+      "bbox_a": null,
+      "bbox_b": [
+        0.4371949830378424,
+        0.4753212786622869,
+        0.466621764532696,
+        0.48213035244799174
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'SEE DWG 59' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_50f79a0184a0",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 0
+    },
+    {
+      "after": "NOTE 30",
+      "bbox_a": null,
+      "bbox_b": [
+        0.47571533968083857,
+        0.8993989888668878,
+        0.4957792731428596,
+        0.9062080626525927
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'NOTE 30' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_e8008a00bc44",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 0
+    }
+  ],
+  "counts": {
+    "added": 2,
+    "modified": 5,
+    "moved": 2,
+    "removed": 3
+  },
+  "pair_id": "lift-gas-pid-scanned",
+  "pid_a": "LFT-PID-27-RA",
+  "pid_b": "LFT-PID-27-RB",
+  "provenance": {
+    "base_document": "Lift Gas compressor-P&ID.pdf",
+    "caveat": "These are plausible synthetic revisions, not observed revision history.",
+    "degradation": {
+      "A": {
+        "blur_radius": 0.4,
+        "dpi": 200,
+        "illumination_strength": 0.06,
+        "jpeg_quality": 85,
+        "max_skew_deg": 0.4,
+        "noise_sigma": 4.0,
+        "profile": "light",
+        "seed": 20260790,
+        "skew_per_page_deg": [
+          -0.039
+        ]
+      },
+      "B": {
+        "blur_radius": 0.4,
+        "dpi": 200,
+        "illumination_strength": 0.06,
+        "jpeg_quality": 85,
+        "max_skew_deg": 0.4,
+        "noise_sigma": 4.0,
+        "profile": "light",
+        "seed": 20260791,
+        "skew_per_page_deg": [
+          -0.371
+        ]
+      }
+    },
+    "degradation_caveat": "Scanner artifacts are modelled (skew, uneven illumination, blur, sensor noise, JPEG), not observed. Numbers on this pair measure robustness to the noise model we chose, not to a real scanner.",
+    "known_artifact": "Replacement text renders in Helvetica rather than the document's original typeface. Font is not used as a matching signal anywhere in the pipeline, so this cannot leak the answer to the delta engine.",
+    "method": "Revision B generated by scripted edits applied with PyMuPDF redaction. Ground truth is recorded from the operations actually applied, so it is exact rather than hand-labelled.",
+    "recipe": {
+      "add": 2,
+      "delete": 3,
+      "modify": 5,
+      "move": 2,
+      "rerender_probes": 3
+    },
+    "revision_a_stats": {
+      "characters": 9747,
+      "page_size_pt": [
+        1191,
+        842
+      ],
+      "pages": 1,
+      "vector_paths": 5391
+    },
+    "seed": 20260725,
+    "source": "Supplied with the assignment brief by email, 24 July 2026. Both revisions rendered to raster and degraded to simulate a scan; neither has a text layer.",
+    "title": "Lift Gas Compressor P&ID (scanned)"
+  },
+  "source_format": "scanned_pdf",
+  "unchanged_probes": [
+    {
+      "after": "2\"",
+      "bbox_a": [
+        0.6902770739858837,
+        0.27489321022305524,
+        0.6946479803769154,
+        0.2817022726824618
+      ],
+      "bbox_b": [
+        0.6902770739858837,
+        0.27489319889675695,
+        0.6946624490168607,
+        0.2817022726824618
+      ],
+      "before": "2\"",
+      "change_type": "unchanged",
+      "description": "'2\"' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_810f71436dfe",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "26-000006-001",
+      "bbox_a": [
+        0.030931990052550706,
+        0.11627088533161371,
+        0.06072461234732499,
+        0.1230799568520589
+      ],
+      "bbox_b": [
+        0.030931990052550706,
+        0.11627088306635405,
+        0.06357920603364206,
+        0.1230799568520589
+      ],
+      "before": "26-000006-001",
+      "change_type": "unchanged",
+      "description": "'26-000006-001' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_be12f25707ef",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    },
+    {
+      "after": "4\"-PV-26-9048-GC11S-38",
+      "bbox_a": [
+        0.7518387929818692,
+        0.23213786580500298,
+        0.8010119126685821,
+        0.23894692826440952
+      ],
+      "bbox_b": [
+        0.7518387929818692,
+        0.23213785447870466,
+        0.8078570255522215,
+        0.23894692826440952
+      ],
+      "before": "4\"-PV-26-9048-GC11S-38",
+      "change_type": "unchanged",
+      "description": "'4\"-PV-26-9048-GC11S-38' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_60940dc1aada",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 0
+    }
+  ]
+}

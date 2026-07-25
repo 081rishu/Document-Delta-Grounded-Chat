@@ -1,0 +1,310 @@
+{
+  "changes": [
+    {
+      "after": "6\"-PV-26-9007-FC11S-08",
+      "bbox_a": [
+        0.06680100550679575,
+        0.23694831685045836,
+        0.11547898965958885,
+        0.24380427924584322
+      ],
+      "bbox_b": [
+        0.06680100550679575,
+        0.23694831741677327,
+        0.12239554492251328,
+        0.24380427924584322
+      ],
+      "before": "8\"-PV-26-9007-FC11S-08",
+      "change_type": "modified",
+      "description": "line number revised from 8\"-PV-26-9007-FC11S-08 to 6\"-PV-26-9007-FC11S-08",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_caa3c11727e6",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 1
+    },
+    {
+      "after": "1.5\"-WC-40-9035-AC21-00",
+      "bbox_a": [
+        0.07405541305477933,
+        0.45728086349233593,
+        0.12273339720757241,
+        0.46413680776564353
+      ],
+      "bbox_b": [
+        0.07405541305477933,
+        0.4572808459365736,
+        0.13234001087824862,
+        0.46413680776564353
+      ],
+      "before": "2\"-WC-40-9035-AC21-00",
+      "change_type": "modified",
+      "description": "line number revised from 2\"-WC-40-9035-AC21-00 to 1.5\"-WC-40-9035-AC21-00",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_4ffc27762912",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 1
+    },
+    {
+      "after": "3\"-VA-26-9111-AS20S-00",
+      "bbox_a": [
+        0.4405037906368073,
+        0.2509150742918182,
+        0.4897049424229901,
+        0.2577710366872031
+      ],
+      "bbox_b": [
+        0.4405037906368073,
+        0.25091507485813314,
+        0.4961031769421458,
+        0.2577710366872031
+      ],
+      "before": "2\"-VA-26-9111-AS20S-00",
+      "change_type": "modified",
+      "description": "line number revised from 2\"-VA-26-9111-AS20S-00 to 3\"-VA-26-9111-AS20S-00",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_f7d435284ab2",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 1
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.7604029837223184,
+        0.24236399091054595,
+        0.809080698828453,
+        0.24921995330593083
+      ],
+      "bbox_b": null,
+      "before": "4\"-PV-26-9020-FC11S-38",
+      "change_type": "removed",
+      "description": "line_number '4\"-PV-26-9020-FC11S-38' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_c7ca4effb3db",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": null
+    },
+    {
+      "after": "3\"",
+      "bbox_a": [
+        0.3744080461042454,
+        0.33272032386616684,
+        0.37880906009754145,
+        0.33957626813947445
+      ],
+      "bbox_b": [
+        0.3786284828835546,
+        0.3532970373634851,
+        0.3830440560972941,
+        0.36015299919255506
+      ],
+      "before": "3\"",
+      "change_type": "moved",
+      "description": "pipe_size '3\"' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_0cc6f6914f45",
+      "object_type": "dimension",
+      "page_a": 0,
+      "page_b": 1
+    },
+    {
+      "after": "2\"-WC-40-9034-AC21-00",
+      "bbox_a": [
+        0.07405541305477933,
+        0.4910575884821296,
+        0.12273339720757241,
+        0.4979135327554372
+      ],
+      "bbox_b": [
+        0.09040660664011843,
+        0.5036233656456023,
+        0.14464884651752855,
+        0.5104793274746723
+      ],
+      "before": "2\"-WC-40-9034-AC21-00",
+      "change_type": "moved",
+      "description": "line_number '2\"-WC-40-9034-AC21-00' relocated on the sheet",
+      "edit_op": "move_text",
+      "granularity": "object",
+      "gt_id": "gt_6dc1e03cb372",
+      "object_type": "text",
+      "page_a": 0,
+      "page_b": 1
+    },
+    {
+      "after": "26-000004-002",
+      "bbox_a": [
+        0.030931990052550706,
+        0.22344427040806858,
+        0.06072461234732499,
+        0.23025333286747512
+      ],
+      "bbox_b": [
+        0.030931990052550706,
+        0.2234442590817703,
+        0.06357920603364206,
+        0.23025333286747512
+      ],
+      "before": "26-000004-001",
+      "change_type": "modified",
+      "description": "document reference updated from 26-000004-001 to 26-000004-002",
+      "edit_op": "modify_text",
+      "granularity": "object",
+      "gt_id": "gt_173234cfaffc",
+      "object_type": "text",
+      "page_a": 1,
+      "page_b": 0
+    },
+    {
+      "after": null,
+      "bbox_a": [
+        0.08201511360636085,
+        0.11042767522453979,
+        0.10722500331055508,
+        0.11723674674498497
+      ],
+      "bbox_b": null,
+      "before": "26-PY-9077A",
+      "change_type": "removed",
+      "description": "instrument_tag '26-PY-9077A' deleted",
+      "edit_op": "delete_text",
+      "granularity": "object",
+      "gt_id": "gt_0ab78b0430e9",
+      "object_type": "symbol",
+      "page_a": 1,
+      "page_b": null
+    },
+    {
+      "after": "SEE DWG 97",
+      "bbox_a": null,
+      "bbox_b": [
+        0.4668686032487353,
+        0.49089932948931436,
+        0.49629538474358886,
+        0.4977084032750192
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'SEE DWG 97' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_2fc07f2532a7",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 0
+    },
+    {
+      "after": "NOTE 32",
+      "bbox_a": null,
+      "bbox_b": [
+        0.6392275715419787,
+        0.8197899148991662,
+        0.6592915050039997,
+        0.8265989886848711
+      ],
+      "before": null,
+      "change_type": "added",
+      "description": "annotation 'NOTE 32' added",
+      "edit_op": "add_text",
+      "granularity": "object",
+      "gt_id": "gt_982982370175",
+      "object_type": "note",
+      "page_a": null,
+      "page_b": 0
+    }
+  ],
+  "counts": {
+    "added": 2,
+    "modified": 4,
+    "moved": 2,
+    "removed": 2
+  },
+  "pair_id": "two-sheet-set",
+  "pid_a": "SET-PID-2SH-RA",
+  "pid_b": "SET-PID-2SH-RB",
+  "provenance": {
+    "base_document": "merged_two_sheet.pdf",
+    "caveat": "These are plausible synthetic revisions, not observed revision history.",
+    "known_artifact": "Replacement text renders in Helvetica rather than the document's original typeface. Font is not used as a matching signal anywhere in the pipeline, so this cannot leak the answer to the delta engine.",
+    "method": "Revision B generated by scripted edits applied with PyMuPDF redaction. Ground truth is recorded from the operations actually applied, so it is exact rather than hand-labelled.",
+    "recipe": {
+      "add": 2,
+      "delete": 2,
+      "modify": 4,
+      "move": 2,
+      "rerender_probes": 2
+    },
+    "revision_a_stats": {
+      "characters": 18278,
+      "page_size_pt": [
+        1191,
+        842
+      ],
+      "pages": 2,
+      "vector_paths": 9986
+    },
+    "seed": 20260725,
+    "sheet_reorder": "Sheets swapped in revision B after edits were applied: revision A sheet 1 is revision B sheet 2 and vice versa. Ground truth records page_a and page_b separately, so a delta engine that assumes sheet i maps to sheet i will mislabel every change on this pair.",
+    "source": "Constructed by concatenating the two supplied P&IDs into one two-sheet document. Revision B additionally has its two sheets swapped, so sheet matching cannot assume sheet i maps to sheet i.",
+    "title": "Two-sheet drawing set (sheets reordered between revisions)"
+  },
+  "source_format": "native_pdf",
+  "unchanged_probes": [
+    {
+      "after": "4\"-VF-43-9033-AC11S-00",
+      "bbox_a": [
+        0.9308815546940596,
+        0.4004514064471682,
+        0.9795249855688497,
+        0.40726048702865203
+      ],
+      "bbox_b": [
+        0.9308815546940596,
+        0.4004514132429472,
+        0.9860958820782668,
+        0.40726048702865203
+      ],
+      "before": "4\"-VF-43-9033-AC11S-00",
+      "change_type": "unchanged",
+      "description": "'4\"-VF-43-9033-AC11S-00' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_f78513916648",
+      "object_type": "text",
+      "page_a": 1,
+      "page_b": 0
+    },
+    {
+      "after": "40-900003-001",
+      "bbox_a": [
+        0.03032745502257327,
+        0.5536580572785221,
+        0.06012008372322038,
+        0.5604671378600059
+      ],
+      "bbox_b": [
+        0.03032745502257327,
+        0.5536580640743011,
+        0.06297467100366462,
+        0.5604671378600059
+      ],
+      "before": "40-900003-001",
+      "change_type": "unchanged",
+      "description": "'40-900003-001' re-rendered without semantic change -- reporting this is a false positive",
+      "edit_op": "rerender_text",
+      "granularity": "object",
+      "gt_id": "gt_c60aad49b1fe",
+      "object_type": "text",
+      "page_a": 1,
+      "page_b": 0
+    }
+  ]
+}

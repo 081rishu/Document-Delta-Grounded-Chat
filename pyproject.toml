@@ -1,0 +1,43 @@
+[project]
+name = "delta-chat"
+version = "0.1.0"
+description = "Document Delta & Grounded Chat — revision delta over native and scanned PDFs"
+requires-python = ">=3.10"
+dependencies = [
+    "pymupdf>=1.24",        # native PDF text/vector extraction, rasterisation
+    "pillow>=10.0",         # image handling
+    "numpy>=1.26",
+    "opencv-python-headless>=4.9",  # deskew, registration (ECC/ORB), SSIM
+    "rapidfuzz>=3.6",       # text similarity for object correspondence
+    "scipy>=1.11",          # Hungarian assignment
+    "rank-bm25>=0.2.2",     # lexical retrieval
+    "openai>=1.40",         # LLM/VLM client
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+# Pinned explicitly rather than left to the default, so `make lint` gives the same answer
+# on a reviewer's machine as on ours regardless of ruff version.
+select = ["E", "F", "I", "UP", "SIM", "RUF", "ISC"]
+
+# BLE (blind-except) is deliberately not selected. This pipeline catches broad exceptions
+# at exactly three places -- opening a PDF, decoding an embedded image, finding tables --
+# and converts them into typed failures or logged warnings. Those are untrusted-input
+# boundaries where a malformed file must degrade the request rather than crash the run,
+# and each site says so. Enabling the rule would mean a `noqa` on every one of them.
+
+[tool.ruff.lint.per-file-ignores]
+# Scripts in tools/ put `src` on sys.path before importing from it, so their imports
+# genuinely cannot all sit at the top of the file.
+"tools/*.py" = ["E402"]

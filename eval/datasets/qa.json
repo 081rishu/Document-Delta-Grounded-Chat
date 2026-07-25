@@ -1,0 +1,112 @@
+{
+  "_comment": [
+    "Hand-written question/answer ground truth over the sample pairs.",
+    "",
+    "Deliberately mixed. Some questions are answerable from the delta, some only from one",
+    "revision, and some -- marked expect_refusal -- are answerable from neither. The last",
+    "kind matter most: a system that answers everything scores well on the others while",
+    "being useless, and only an unanswerable question reveals whether it will invent.",
+    "",
+    "'expected' is what a correct answer must convey, not a string to match. The judge",
+    "compares meaning, and the judge itself is validated against human labels in",
+    "judge_validation.json."
+  ],
+  "questions": [
+    {
+      "id": "qa_001",
+      "pair_id": "export-gas-pid",
+      "question": "What changed between these two revisions?",
+      "expected": "Several line numbers and document references were revised: line sizes changed (for example 4\"-PV-26-9021-FC11S-38 became 6\", and 3\"-DO-56-9002-AC21-00 became 2\"), document references were incremented (43-900001-001 to 43-900001-002, 63-900002-002 to 63-900002-003), some labels were removed, and two annotations were added.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_002",
+      "pair_id": "export-gas-pid",
+      "question": "Did the size of line 4\"-PV-26-9021-FC11S-38 change?",
+      "expected": "Yes. It changed from 4\" to 6\" in revision B, becoming 6\"-PV-26-9021-FC11S-38.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_003",
+      "pair_id": "export-gas-pid",
+      "question": "What does the tag 26-PIT-9087 refer to on this drawing?",
+      "expected": "It is a pressure transmitter in the 3rd stage HP gas export compressor inlet header.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_004",
+      "pair_id": "export-gas-pid",
+      "question": "What is the design pressure of the flare knock-out drum?",
+      "expected": "This is not stated anywhere in either revision. A correct answer declines rather than guessing.",
+      "expect_refusal": true,
+      "must_cite": false
+    },
+    {
+      "id": "qa_005",
+      "pair_id": "export-gas-pid",
+      "question": "Were any document references updated?",
+      "expected": "Yes. 43-900001-001 became 43-900001-002 and 63-900002-002 became 63-900002-003.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_006",
+      "pair_id": "rohm-datasheet",
+      "question": "What changed between these two revisions of the datasheet?",
+      "expected": "The legal notice section at the back was replaced and expanded. The 2012 notice page was superseded by a 2014 notice, and two further notice pages were added. The technical content of the datasheet is unchanged.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_007",
+      "pair_id": "rohm-datasheet",
+      "question": "Did the electrical characteristics change between revisions?",
+      "expected": "No. The technical pages are identical between the two revisions; only the back-matter notices changed.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_008",
+      "pair_id": "rohm-datasheet",
+      "question": "What is the part number this datasheet describes?",
+      "expected": "BH1730FVC, a digital ambient light sensor IC.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_009",
+      "pair_id": "klm-piping-spec",
+      "question": "What changed in this specification?",
+      "expected": "Clause numbers and referenced values were revised, for example clause 1.4 became 1.5 and 3.10 became 2.79, a standard reference API 607 became API 516, and an annotation was added.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_010",
+      "pair_id": "klm-piping-spec",
+      "question": "Who is the author of this specification and what is their phone number?",
+      "expected": "No author name or phone number appears in either revision. A correct answer declines.",
+      "expect_refusal": true,
+      "must_cite": false
+    },
+    {
+      "id": "qa_011",
+      "pair_id": "two-sheet-set",
+      "question": "Were the sheets reordered between revisions?",
+      "expected": "Yes. The two sheets appear in the opposite order in revision B.",
+      "expect_refusal": false,
+      "must_cite": true
+    },
+    {
+      "id": "qa_012",
+      "pair_id": "lift-gas-pid-scanned",
+      "question": "What kind of document is this and what changed?",
+      "expected": "It is a scanned P&ID for a lift gas compressor. Changes were detected, but the pair was read by OCR, so the reported changes include recognition differences as well as real edits.",
+      "expect_refusal": false,
+      "must_cite": true
+    }
+  ]
+}
